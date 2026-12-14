@@ -128,7 +128,7 @@ def update_scholar_metrics(
     def _replace_stat(label: str, new_val: str, min_check: bool = True) -> None:
         nonlocal updated
         pattern = re.compile(
-            rf'(<span class="stat-number">)([^<]+)(</span>\s*<span class="stat-label">{re.escape(label)}</span>)'
+            rf'(<span class="stat-number">)([^<]+)(</span>\s*<span class="stat-label"[^>]*>{re.escape(label)}</span>)'
         )
         m = pattern.search(updated)
         if not m:
@@ -182,10 +182,10 @@ def update_scholar_metrics(
 
     if h_index and h_index > 0:
         _replace_stat("h-index", str(h_index))
-        intro_h = re.compile(r"(Google Scholar, h-index:\s*)(\d+)")
+        intro_h = re.compile(r"(h-index:\s*)(\d+)")
         m_h = intro_h.search(updated)
         if m_h and h_index > int(m_h.group(2)):
-            updated = intro_h.sub(rf"\g<1>{h_index}", updated, count=1)
+            updated = intro_h.sub(rf"\g<1>{h_index}", updated)
             changes.append(
                 f"Updated intro h-index: `{m_h.group(2)}` → `{h_index}`"
             )
@@ -195,7 +195,7 @@ def update_scholar_metrics(
         intro_i10 = re.compile(r"(i10-index:\s*)(\d+)")
         m_i10 = intro_i10.search(updated)
         if m_i10 and i10_index > int(m_i10.group(2)):
-            updated = intro_i10.sub(rf"\g<1>{i10_index}", updated, count=1)
+            updated = intro_i10.sub(rf"\g<1>{i10_index}", updated)
             changes.append(
                 f"Updated intro i10-index: `{m_i10.group(2)}` → `{i10_index}`"
             )

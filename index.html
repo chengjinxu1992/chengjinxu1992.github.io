@@ -17,7 +17,7 @@
     <meta name="author" content="Chengjin Xu">
     <link rel="shortcut icon" href="img/AIicon.png">
 
-    <title>徐铖晋 - 个人主页与学术简历</title>
+    <title>Chengjin Xu (徐铖晋) - Personal Homepage &amp; Academic CV</title>
 
     <!-- Bootstrap core CSS -->
     <link href="dist/css/bootstrap.min.css" rel="stylesheet">
@@ -44,12 +44,17 @@
         </div>
         <div class="navbar-collapse collapse">
         <ul class="nav nav-pills pull-right">
-          <li class="active"><a href="#">Home</a></li>
-          <li><a href="#research">Research</a></li>
-          <li><a href="#news">News</a></li>
-          <li><a href="#activities">Honors</a></li>
-          <li><a href="#publication">Publications</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li class="active"><a href="#" data-zh="首页">Home</a></li>
+          <li><a href="#research" data-zh="研究工作">Research</a></li>
+          <li><a href="#news" data-zh="最新动态">News</a></li>
+          <li><a href="#activities" data-zh="荣誉与服务">Honors</a></li>
+          <li><a href="#publication" data-zh="论文列表">Publications</a></li>
+          <li><a href="#contact" data-zh="联系方式">Contact</a></li>
+          <li class="lang-toggle-item">
+            <button id="lang-toggle" class="lang-toggle-btn" type="button" onclick="toggleLanguage()" aria-label="Switch language">
+              <i class="fas fa-globe"></i> <span id="lang-toggle-label">中文</span>
+            </button>
+          </li>
         </ul>
         </div>
       </div>
@@ -64,13 +69,13 @@
             <img src="img/xuchengjin.jpg" alt="Chengjin Xu" class="profile-photo">
             
             <div class="profile-badges">
-              <span class="badge-item highlight">
+              <span class="badge-item highlight" data-zh="<i class=&quot;fas fa-trophy&quot;></i> 华为「天才少年」计划">
                 <i class="fas fa-trophy"></i> Huawei Genius Youth
               </span>
-              <span class="badge-item">
+              <span class="badge-item" data-zh="<i class=&quot;fas fa-briefcase&quot;></i> 数创弧光 联合创始人兼 CTO">
                 <i class="fas fa-briefcase"></i> DataArc CTO & Co-founder
               </span>
-              <span class="badge-item">
+              <span class="badge-item" data-zh="<i class=&quot;fas fa-award&quot;></i> 深圳「鹏城孔雀计划」B档人才">
                 <i class="fas fa-award"></i> Pengcheng Peacock Plan
               </span>
             </div>
@@ -78,11 +83,11 @@
             <div class="profile-stats">
               <div class="stat-card">
                 <span class="stat-number">70+</span>
-                <span class="stat-label">Papers</span>
+                <span class="stat-label" data-zh="发表论文">Papers</span>
               </div>
               <div class="stat-card">
                 <span class="stat-number">7600+</span>
-                <span class="stat-label">Citations</span>
+                <span class="stat-label" data-zh="谷歌引用">Citations</span>
               </div>
               <div class="stat-card">
                 <span class="stat-number">29</span>
@@ -94,7 +99,7 @@
               </div>
             </div>
             
-            <a href="mailto:xuchengjin@dataarctech.com" class="btn-contact">
+            <a href="mailto:xuchengjin@dataarctech.com" class="btn-contact" data-zh="<i class=&quot;fas fa-envelope&quot;></i> 联系我">
               <i class="fas fa-envelope"></i> Contact
             </a>
           </div>
@@ -102,7 +107,7 @@
           <!-- Right Column -->
           <div class="profile-right">
             <div class="profile-intro">
-              <p>
+              <p data-zh="我毕业于<strong>德国波恩大学</strong>并获得<strong>计算机科学博士学位</strong>，师从 <strong>Jens Lehmann 教授</strong>（AMiner 知识工程最具影响力学者、Amazon AlexaAI 首席科学家、DBpedia 联合创始人），博士期间主要从事时序知识图谱表示学习与推理研究。此前，我在<strong>浙江大学</strong>获得本科与硕士学位。">
                 I received my <strong>Ph.D. in Computer Science</strong> from the <strong>University of Bonn</strong>, 
                 supervised by <strong>Prof. Jens Lehmann</strong> (AMiner Most Influential Scholar for Knowledge Engineering, 
                 Chief Scientist of Amazon AlexaAI, and Co-Founder of DBpedia). 
@@ -110,7 +115,7 @@
                 Previously, I obtained my bachelor's and master's degree from <strong>Zhejiang University</strong>.
               </p>
               
-              <p>
+              <p data-zh="我以第一作者或通讯作者身份在自然语言处理（NLP）与数据挖掘（DM）国际顶级会议及期刊（如 <strong>ICLR、NeurIPS、WWW、SIGIR、EMNLP、TKDE</strong>）发表论文 <strong>20 余篇</strong>；累计发表学术论文 <strong>70 余篇</strong>，Google Scholar 总引用超过 <strong>7,600 次</strong>（h-index: 29，i10-index: 48）。">
                 I have published <strong>20+ papers</strong> as the first or corresponding author in top international 
                 conferences and journals in natural language processing (NLP) and data mining (DM), such as 
                 <strong>ICLR, NeurIPS, WWW, SIGIR, EMNLP, and TKDE</strong>. In total, I have published over <strong>70 papers</strong>, 
@@ -119,8 +124,8 @@
             </div>
             
             <div class="highlight-box">
-              <h4><i class="fas fa-building"></i> Current Position</h4>
-              <p>
+              <h4 data-zh="<i class=&quot;fas fa-building&quot;></i> 现任职务"><i class="fas fa-building"></i> Current Position</h4>
+              <p data-zh="现任<strong>粤港澳大湾区数字经济研究院（IDEA）AI 金融研究科学家</strong>，获评深圳市「鹏城孔雀计划」<strong>特聘岗位 B 档人才</strong>。2025 年 1 月，我联合创立了由 IDEA 孵化的 <strong>数创弧光（DataArc Tech. Ltd.）</strong> 并担任 <strong>CTO</strong>。数创弧光专注于大模型知识驱动<strong>合成数据技术</strong>，打造 <strong>SynData Platform</strong> 与 <strong>Living KB</strong> 等核心产品，系统性解决大模型在继续预训练、SFT 与强化学习阶段的数据稀缺、隐私合规及多语种/垂类领域训练难题。">
                 I am an <strong>AI Financial Research Scientist</strong> at <strong>IDEA (GBA)</strong> 
                 and have been approved as a <strong>Category B Talent</strong> under the Shenzhen "Pengcheng Peacock Plan." 
                 In January 2025, I co-founded <strong>DataArc Tech. Ltd. (数创弧光)</strong>, incubated by IDEA, where I serve as <strong>CTO</strong>. 
@@ -129,21 +134,21 @@
             </div>
             
             <div>
-              <h4 style="font-size: 14px; font-weight: 600; color: #1e3a8a; margin-bottom: 12px;">
+              <h4 style="font-size: 14px; font-weight: 600; color: #1e3a8a; margin-bottom: 12px;" data-zh="<i class=&quot;fas fa-microscope&quot;></i> 研究方向">
                 <i class="fas fa-microscope"></i> Research Interests
               </h4>
               <div class="research-interests">
-                <span class="interest-tag">LLM Reasoning & Agents</span>
-                <span class="interest-tag">Knowledge-enhanced LLMs</span>
-                <span class="interest-tag">Multimodal LLMs</span>
-                <span class="interest-tag">Synthetic Data Generation</span>
-                <span class="interest-tag">LLM Pretraining & Fine-tuning</span>
+                <span class="interest-tag" data-zh="大模型推理与智能体">LLM Reasoning & Agents</span>
+                <span class="interest-tag" data-zh="知识增强大模型">Knowledge-enhanced LLMs</span>
+                <span class="interest-tag" data-zh="多模态大模型">Multimodal LLMs</span>
+                <span class="interest-tag" data-zh="合成数据生成">Synthetic Data Generation</span>
+                <span class="interest-tag" data-zh="大模型预训练与微调">LLM Pretraining & Fine-tuning</span>
               </div>
             </div>
             
             <div class="hiring-banner">
-              <h4><i class="fas fa-users"></i> We're Hiring!</h4>
-              <p>
+              <h4 data-zh="<i class=&quot;fas fa-users&quot;></i> 团队招聘"><i class="fas fa-users"></i> We're Hiring!</h4>
+              <p data-zh="<strong>数创弧光 DataArc（深圳前海）</strong>长期招募<strong>自驱力强的实习生</strong>及<strong>联合创业伙伴</strong>。如果你对大模型合成数据技术与智能体方向充满热情，欢迎发送简历至 <a href=&quot;mailto:xuchengjin@dataarctech.com&quot;>xuchengjin@dataarctech.com</a>。">
                 <strong>DataArc (Shenzhen)</strong> is looking for <strong>self-motivated interns</strong> and 
                 <strong>co-founding partners</strong>. 
                 If you are interested in synthetic data technologies, please send your CV to 
@@ -159,7 +164,7 @@
 
     <div class="container">
         <div class="page-header">
-            <h2>Selected Research Work</h2>
+            <h2 data-zh="代表性研究工作">Selected Research Work</h2>
         </div>
       
         <div class="research-card">
@@ -167,7 +172,7 @@
             <div class="research-icon">
               <i class="fas fa-brain"></i>
             </div>
-            <h3 class="research-title">Knowledge-driven LLMs</h3>
+            <h3 class="research-title" data-zh="知识驱动大语言模型（Knowledge-driven LLMs）">Knowledge-driven LLMs</h3>
           </div>
           
           <div class="research-content">
@@ -176,15 +181,15 @@
             </div>
             
             <div class="research-text">
-              <p>
+              <p data-zh="大语言模型已成为自然语言处理领域的核心基石，在文本生成与理解等任务中表现卓越。然而在知识密集型场景下，大模型仍面临可解释性不足、安全性隐患、幻觉问题、知识过时及深度推理能力受限等挑战。">
                 LLMs have become indispensable in the field of natural language processing, excelling in various reasoning tasks such as text generation and understanding. Despite their remarkable performance, these models encounter challenges related to explainability, safety, hallucination, out-of-date knowledge, and deep reasoning capabilities, particularly when dealing with knowledge-intensive tasks.
               </p>
               
-              <p>
+              <p data-zh="我们的研究探索以「知识驱动的大模型推理」来破解上述瓶颈：让大模型与外部知识环境（如知识图谱、文档语料、数据库、代码库等）进行主动交互与迭代检索，从而显著增强模型的理解与推理能力。">
                 Our research delves into the potential of knowledge-driven LLM reasoning as a promising approach to address these limitations. More specifically, knowledge-driven LLM reasoning leverages LLMs to interact with the external environment (consisting of a variety of knowledge sources, e.g., KGs, textual corpus, databases, code repositories) and retrieve necessary knowledge to enhance the understanding and generation capabilities of LLMs.
               </p>
               
-              <p>
+              <p data-zh="我们先后提出了 <a href=&quot;https://arxiv.org/pdf/2307.07697.pdf&quot;>Think-on-Graph (ICLR'24)</a>、<a href=&quot;https://arxiv.org/abs/2407.10805&quot;>Think-on-Graph 2.0 (ICLR'25)</a>（融合非结构化文档与结构化知识图谱的混合 RAG 框架），以及 <a href=&quot;https://arxiv.org/abs/2509.21710&quot;>Think-on-Graph 3.0 (EACL'27)</a>（面向异构图的多智能体双演化上下文检索框架）。">
                 Among various knowledge sources, KGs offer structured, explicit, and editable representations of knowledge. We first propose an algorithmic framework "Think-on-Graph" (<a href="https://arxiv.org/pdf/2307.07697.pdf">ToG (ICLR'24)</a>). Building upon ToG, we introduce <a href="https://arxiv.org/abs/2407.10805">Think-on-Graph 2.0 (ICLR'25)</a>, a hybrid RAG framework that iteratively retrieves information from both unstructured documents and structured knowledge graphs, and <a href="https://arxiv.org/abs/2509.21710">Think-on-Graph 3.0 (EACL'27)</a>, which enables adaptive multi-agent dual-evolving context retrieval over heterogeneous graphs.
               </p>
             </div>
@@ -196,7 +201,7 @@
             <div class="research-icon">
               <i class="fas fa-database"></i>
             </div>
-            <h3 class="research-title">Synthetic Data Technology</h3>
+            <h3 class="research-title" data-zh="大模型合成数据技术（Synthetic Data Technology）">Synthetic Data Technology</h3>
           </div>
           
           <div class="research-content">
@@ -205,15 +210,15 @@
             </div>
             
             <div class="research-text">
-              <p>
+              <p data-zh="在高质量真实语料受限或涉及隐私合规的领域中，合成数据已成为训练与持续提升大模型能力的关键技术，能够有效缓解数据稀缺并兼顾数据隐私安全。">
                 Synthetic data has emerged as a critical technology for training and improving large language models, especially when dealing with limited or proprietary data. High-quality synthetic data can significantly enhance model performance while addressing privacy concerns and data scarcity issues.
               </p>
               
-              <p>
+              <p data-zh="我们聚焦基于知识图谱的高质量合成数据生成框架，提出了 <a href=&quot;https://arxiv.org/abs/2505.00979&quot;>Synthesize-on-Graph (SoG)</a>，利用跨文档知识关联高效合成高密度训练语料。">
                 Our research focuses on developing advanced synthetic data generation frameworks that leverage knowledge graphs to create more accurate and contextually rich training data. We propose <a href="https://arxiv.org/abs/2505.00979">Synthesize-on-Graph (SoG)</a>, a novel framework that incorporates cross-document knowledge associations for efficient corpus synthesis.
               </p>
               
-              <p>
+              <p data-zh="针对大模型长上下文推理难题，我们提出了 <a href=&quot;https://arxiv.org/abs/2502.12583&quot;>LongFaith (ACL'25)</a> 以合成高忠实度长文本推理指令数据；同时探索了面向隐私保护的<a href=&quot;https://arxiv.org/abs/2601.05635&quot;>加密合成数据继续预训练</a>方案。">
                 To address the challenge of long-context reasoning in LLMs, we introduce <a href="https://arxiv.org/abs/2502.12583">LongFaith (ACL'25)</a>, which focuses on synthesizing faithful long-context reasoning instruction datasets. Furthermore, we explore privacy-preserving approaches through <a href="https://arxiv.org/abs/2601.05635">continual pretraining on encrypted synthetic data</a>.
               </p>
             </div>
@@ -225,103 +230,103 @@
 
     <div class="container">
         <div class="page-header">
-            <h2>News</h2>
+            <h2 data-zh="最新动态">News</h2>
         </div>
         
         <div class="news-container">
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2026.12]</span> 入选国际顶级会议 <a href=&quot;https://www2027.thewebconf.org/&quot;>WWW'27</a> <b>领域主席（Area Chair）</b>。">
             <span class="news-date">[2026.12]</span> I was selected to serve as an <b>Area Chair</b> for <a href="https://www2027.thewebconf.org/">WWW'27</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2026.11]</span> 论文 <a href=&quot;https://arxiv.org/abs/2509.21710&quot;>Think-on-Graph 3.0</a> 被 <a href=&quot;https://2027.eacl.org/&quot;>EACL'27</a> 录用。">
             <span class="news-date">[2026.11]</span> <a href="https://arxiv.org/abs/2509.21710">Think-on-Graph 3.0</a> was accepted to <a href="https://2027.eacl.org/">EACL'27</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2026.08]</span> 论文 <a href=&quot;https://www.the-innovation.org/ai-plus&quot;>Extracting Creativity from Hallucination: Rethinking Large Language Models</a> 被期刊 <i>AI Plus</i>（Vol. 1）录用。">
             <span class="news-date">[2026.08]</span> Our paper <a href="https://www.the-innovation.org/ai-plus">Extracting Creativity from Hallucination: Rethinking Large Language Models</a> was accepted to <i>AI Plus</i> (Vol. 1).
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2026.06]</span> <b>数创弧光（DataArc Tech. Ltd.）</b>完成新一轮融资，加速知识驱动合成数据平台（<b>SynData</b> 与 <b>Living KB</b>）研发及海内外企业级与多语种 AI 市场拓展。">
             <span class="news-date">[2026.06]</span> <b>DataArc Tech. Ltd. (数创弧光)</b> completed a new round of financing to accelerate R&amp;D on our knowledge-driven synthetic data platforms (<b>SynData</b> &amp; <b>Living KB</b>) and global expansion across enterprise and multilingual AI markets.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2026.05]</span> 4 篇论文被 <a href=&quot;https://2026.aclweb.org/&quot;>ACL'26</a> 录用：<a href=&quot;https://arxiv.org/abs/2605.08138v1&quot;>DataArc-SynData-Toolkit</a>（Demo Track）、<a href=&quot;https://arxiv.org/abs/2505.17266v3&quot;>Select2Reason</a>、<a href=&quot;https://arxiv.org/abs/2604.09750v1&quot;>Conflicts Make Large Reasoning Models Vulnerable to Attacks</a> 以及 <a href=&quot;https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=sIts5VgAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=sIts5VgAAAAJ:abG-DnoFyZgC&quot;>JudgeAgent</a>。">
             <span class="news-date">[2026.05]</span> Four papers were accepted to <a href="https://2026.aclweb.org/">ACL'26</a>: <a href="https://arxiv.org/abs/2605.08138v1">DataArc-SynData-Toolkit</a> (Demo Track), <a href="https://arxiv.org/abs/2505.17266v3">Select2Reason</a>, <a href="https://arxiv.org/abs/2604.09750v1">Conflicts Make Large Reasoning Models Vulnerable to Attacks</a>, and <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=sIts5VgAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=sIts5VgAAAAJ:abG-DnoFyZgC">JudgeAgent</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2026.02]</span> 入选国际顶级会议 <a href=&quot;https://2026.aclweb.org/&quot;>ACL'26</a> <b>领域主席（Area Chair）</b>。">
             <span class="news-date">[2026.02]</span> I was selected to serve as an <b>Area Chair</b> for <a href="https://2026.aclweb.org/">ACL'26</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2026.01]</span> 正式开源合成数据生成平台 <a href=&quot;https://github.com/DataArcTech/DataArc-SynData-Toolkit&quot;>DataArc SynData Toolkit</a>（GitHub 已获 1.7k+ Stars）。">
             <span class="news-date">[2026.01]</span> We released <a href="https://github.com/DataArcTech/DataArc-SynData-Toolkit">DataArc SynData Toolkit</a>, an open-source synthetic data generation platform (1.7k+ stars).
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2026.01]</span> 论文 <a href=&quot;https://arxiv.org/abs/2601.05635&quot;>Continual Pretraining on Encrypted Synthetic Data</a> 被 <a href=&quot;https://2026.eacl.org/&quot;>EACL'26</a> 录用。">
             <span class="news-date">[2026.01]</span> <a href="https://arxiv.org/abs/2601.05635">Continual Pretraining on Encrypted Synthetic Data</a> was accepted to <a href="https://2026.eacl.org/">EACL'26</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2026.01]</span> 论文 <a href=&quot;https://arxiv.org/abs/2503.17909&quot;>Financial Wind Tunnel</a> 被 <a href=&quot;https://www2026.thewebconf.org/&quot;>WWW'26</a> 录用。">
             <span class="news-date">[2026.01]</span> <a href="https://arxiv.org/abs/2503.17909">Financial Wind Tunnel</a> was accepted to <a href="https://www2026.thewebconf.org/">WWW'26</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2026.01]</span> 论文 <a href=&quot;https://arxiv.org/abs/2505.00979&quot;>Synthesize-on-Graph</a> 被 <a href=&quot;#&quot;>LoG'26</a> 录用。">
             <span class="news-date">[2026.01]</span> <a href="https://arxiv.org/abs/2505.00979">Synthesize-on-Graph</a> was accepted to <a href="#">LoG'26</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2025.11]</span> <b>数创弧光（DataArc Tech. Ltd.）</b>连续完成种子轮及种子+轮融资，加速面向企业级大模型继续预训练、SFT 与 RL 的合成数据方案落地。">
             <span class="news-date">[2025.11]</span> <b>DataArc Tech. Ltd. (数创弧光)</b> completed consecutive Seed and Seed+ financing rounds to scale knowledge-driven synthetic data solutions for enterprise LLM continual pretraining, SFT, and RL.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2025.11]</span> 论文 <a href=&quot;https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=sIts5VgAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=sIts5VgAAAAJ:u9iWguZQMMsC&quot;>BAG: Benchmarking Anomaly Detection on Dynamic Graphs</a> 被 <a href=&quot;https://aaai.org/conference/aaai/aaai-26/&quot;>AAAI'26</a> 录用。">
             <span class="news-date">[2025.11]</span> <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=sIts5VgAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=sIts5VgAAAAJ:u9iWguZQMMsC">BAG: Benchmarking Anomaly Detection on Dynamic Graphs</a> was accepted to <a href="https://aaai.org/conference/aaai/aaai-26/">AAAI'26</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2025.09]</span> 论文 <a href=&quot;#&quot;>SQL-R1</a> 被 <a href=&quot;https://nips.cc/Conferences/2025&quot;>NeurIPS'25</a> 录用。">
             <span class="news-date">[2025.09]</span> <a href="#">SQL-R1</a> was accepted to <a href="https://nips.cc/Conferences/2025">NeurIPS'25</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2025.08]</span> 两篇论文 <a href=&quot;https://doi.org/10.18653/v1/2025.findings-emnlp.432&quot;>VLM Is a Strong Reranker</a> 与 <a href=&quot;https://arxiv.org/abs/2411.06272v2&quot;>Golden Touchstone</a> 被 <a href=&quot;https://2025.emnlp.org/&quot;>EMNLP'25</a> 录用。">
             <span class="news-date">[2025.08]</span> Two papers, <a href="https://doi.org/10.18653/v1/2025.findings-emnlp.432">VLM Is a Strong Reranker</a> and <a href="https://arxiv.org/abs/2411.06272v2">Golden Touchstone</a>, were accepted to <a href="https://2025.emnlp.org/">EMNLP'25</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2025.06]</span> 论文 <a href=&quot;https://openaccess.thecvf.com/content/ICCV2025/html/Xu_ChartPoint_Guiding_MLLMs_with_Grounding_Reflection_for_Chart_Reasoning_ICCV_2025_paper.html&quot;>ChartPoint</a> 被 <a href=&quot;https://iccv.thecvf.com/&quot;>ICCV'25</a> 录用。">
             <span class="news-date">[2025.06]</span> <a href="https://openaccess.thecvf.com/content/ICCV2025/html/Xu_ChartPoint_Guiding_MLLMs_with_Grounding_Reflection_for_Chart_Reasoning_ICCV_2025_paper.html">ChartPoint</a> was accepted to <a href="https://iccv.thecvf.com/">ICCV'25</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2025.05]</span> 论文 <a href=&quot;https://arxiv.org/abs/2502.12583&quot;>LongFaith</a> 被 <a href=&quot;https://2025.aclweb.org/&quot;>ACL'25</a> 录用。">
             <span class="news-date">[2025.05]</span> <a href="https://arxiv.org/abs/2502.12583">LongFaith</a> was accepted to <a href="https://2025.aclweb.org/">ACL'25</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2025.01]</span> 两篇论文被 <a href=&quot;https://iclr.cc/Conferences/2025&quot;>ICLR'25</a> 录用：<a href=&quot;https://arxiv.org/abs/2407.10805&quot;>Think-on-Graph 2.0</a> 与 <a href=&quot;#&quot;>ChartMoE</a>（Oral）。">
             <span class="news-date">[2025.01]</span> Two papers were accepted to <a href="https://iclr.cc/Conferences/2025">ICLR'25</a>: <a href="https://arxiv.org/abs/2407.10805">Think-on-Graph 2.0</a> and <a href="#">ChartMoE</a> (Oral).
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2025.01]</span> 联合创立由 IDEA 孵化的 <b>数创弧光（DataArc Tech. Ltd.）</b>并担任 CTO，专注大模型合成数据技术。">
             <span class="news-date">[2025.01]</span> I co-founded <b>DataArc Tech. Ltd. (数创弧光)</b>, incubated by IDEA, where I serve as CTO focusing on synthetic data technologies for foundation models.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2024.11]</span> 论文 <a href=&quot;#&quot;>Context-aware Inductive KGC</a> 被 <a href=&quot;https://aaai.org/conference/aaai/aaai-25/&quot;>AAAI'25</a> 录用。">
             <span class="news-date">[2024.11]</span> <a href="#">Context-aware Inductive KGC</a> was accepted to <a href="https://aaai.org/conference/aaai/aaai-25/">AAAI'25</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2024.10]</span> 论文 <a href=&quot;#&quot;>Retrieval, Reasoning, Re-ranking</a> 被 <a href=&quot;https://2025.naacl.org/&quot;>NAACL'25</a> 录用。">
             <span class="news-date">[2024.10]</span> <a href="#">Retrieval, Reasoning, Re-ranking</a> was accepted to <a href="https://2025.naacl.org/">NAACL'25</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2024.10]</span> 论文 <a href=&quot;https://arxiv.org/pdf/2402.15048&quot;>MM-ChatAlign</a> 被 <a href=&quot;https://2024.emnlp.org/&quot;>EMNLP'24</a> 录用。">
             <span class="news-date">[2024.10]</span> <a href="https://arxiv.org/pdf/2402.15048">MM-ChatAlign</a> was accepted to <a href="https://2024.emnlp.org/">EMNLP'24</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2024.09]</span> 综述论文 <a href=&quot;https://www.cell.com/the-innovation/fulltext/S2666-6758(25)00456-4&quot;>A Survey on LLM-as-a-Judge</a> 发表于顶级综合期刊 <i>The Innovation</i>。">
             <span class="news-date">[2024.09]</span> Our survey paper <a href="https://www.cell.com/the-innovation/fulltext/S2666-6758(25)00456-4">A Survey on LLM-as-a-Judge</a> was published in <i>The Innovation</i>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2024.05]</span> 论文 <a href=&quot;https://arxiv.org/pdf/2402.15048&quot;>ChatEA</a> 被 <a href=&quot;https://2024.aclweb.org/&quot;>ACL'24</a> 录用。">
             <span class="news-date">[2024.05]</span> <a href="https://arxiv.org/pdf/2402.15048">ChatEA</a> was accepted to <a href="https://2024.aclweb.org/">ACL'24</a>.
           </div>
           
-          <div class="news-item">
+          <div class="news-item" data-zh="<span class=&quot;news-date&quot;>[2024.03]</span> 论文 <a href=&quot;https://arxiv.org/pdf/2304.03468.pdf&quot;>Toward Practical Entity Alignment</a> 被 <a href=&quot;https://www2024.thewebconf.org/&quot;>WWW'24</a> 录用为 Oral 论文。">
             <span class="news-date">[2024.03]</span> <a href="https://arxiv.org/pdf/2304.03468.pdf">Toward Practical Entity Alignment</a> was accepted to <a href="https://www2024.thewebconf.org/">WWW'24</a> as an oral paper.
           </div>
         </div>
@@ -331,26 +336,95 @@
 
     <div class="container">
         <div class="page-header">
-            <h2>Academic Activities and Honors</h2>
+            <h2 data-zh="荣誉奖项与学术服务">Academic Activities and Honors</h2>
         </div>
-        <div class="publication-item">
-          <li><b>Area Chairs:</b> ACL 2026, WWW 2027</li>
-        </div>
-        <div class="publication-item">
-          <li><b>PC Members:</b> NeurIPS, KDD, ICLR, WWW, AAAI, ACL, EMNLP, ECAI</li>
-        </div>
-        <div class="publication-item">
-          <li><b>Reviewers:</b> IEEE TKDE, IEEE TNNLS, IEEE/ACM TASLP</li>
-        </div>
-        <div class="publication-item">
-          <li><b>Honors:</b>
-            <ul>
-              <li>Selected as Area Chair for ACL 2026 and WWW 2027</li>
-              <li>ISWC'2020 Best Student Paper Nominee (3/170)</li>
-              <li>深圳"鹏程孔雀计划"特聘岗位人才（B档）</li>
-              <li>Selected for Huawei "Genius Youth" Program</li>
-            </ul>
-          </li>
+
+        <div class="honors-layout">
+          <!-- Featured Honors & Awards Card -->
+          <div class="honors-card">
+            <div class="honors-card-header">
+              <span class="header-icon"><i class="fas fa-trophy"></i></span>
+              <h3 data-zh="荣誉与奖项">Honors &amp; Awards</h3>
+            </div>
+            <div class="honor-list">
+              <div class="honor-row">
+                <span class="honor-badge-icon"><i class="fas fa-star"></i></span>
+                <div class="honor-body">
+                  <span class="honor-title" data-zh="国际顶会领域主席（Area Chair）">Area Chair — ACL 2026 &amp; WWW 2027</span>
+                  <span class="honor-subtitle" data-zh="受邀担任 ACL 2026 与 WWW 2027 领域主席">Selected to serve as Area Chair for flagship NLP and Web conferences</span>
+                </div>
+              </div>
+
+              <div class="honor-row">
+                <span class="honor-badge-icon"><i class="fas fa-crown"></i></span>
+                <div class="honor-body">
+                  <span class="honor-title" data-zh="华为「天才少年」计划">Huawei "Genius Youth" Program</span>
+                  <span class="honor-subtitle" data-zh="入选华为全球顶尖青年科研人才计划">Selected for Huawei's flagship global top young talent initiative</span>
+                </div>
+              </div>
+
+              <div class="honor-row">
+                <span class="honor-badge-icon"><i class="fas fa-award"></i></span>
+                <div class="honor-body">
+                  <span class="honor-title" data-zh="深圳市「鹏城孔雀计划」特聘岗位人才（B档）">Shenzhen "Pengcheng Peacock Plan" (Category B)</span>
+                  <span class="honor-subtitle" data-zh="深圳市海外高层次特聘岗位人才认定">Approved as Distinguished High-Level Talent in Shenzhen</span>
+                </div>
+              </div>
+
+              <div class="honor-row">
+                <span class="honor-badge-icon"><i class="fas fa-medal"></i></span>
+                <div class="honor-body">
+                  <span class="honor-title" data-zh="ISWC 2020 最佳学生论文提名（3/170）">ISWC'2020 Best Student Paper Nominee (3/170)</span>
+                  <span class="honor-subtitle" data-zh="国际语义网大会最佳学生论文候选">Top 3 out of 170 submissions at the International Semantic Web Conference</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Academic Service Card -->
+          <div class="service-card">
+            <div class="honors-card-header">
+              <span class="header-icon"><i class="fas fa-university"></i></span>
+              <h3 data-zh="学术服务">Academic Service</h3>
+            </div>
+
+            <div class="service-group">
+              <div class="service-group-title" data-zh="<i class=&quot;fas fa-gavel&quot;></i> 领域主席（Area Chairs）">
+                <i class="fas fa-gavel"></i> Area Chairs
+              </div>
+              <div class="service-pills">
+                <span class="service-pill ac-pill">ACL 2026</span>
+                <span class="service-pill ac-pill">WWW 2027</span>
+              </div>
+            </div>
+
+            <div class="service-group">
+              <div class="service-group-title" data-zh="<i class=&quot;fas fa-users-cog&quot;></i> 程序委员会委员（PC Members）">
+                <i class="fas fa-users-cog"></i> PC Members
+              </div>
+              <div class="service-pills">
+                <span class="service-pill">NeurIPS</span>
+                <span class="service-pill">ICLR</span>
+                <span class="service-pill">ACL</span>
+                <span class="service-pill">EMNLP</span>
+                <span class="service-pill">WWW</span>
+                <span class="service-pill">KDD</span>
+                <span class="service-pill">AAAI</span>
+                <span class="service-pill">ECAI</span>
+              </div>
+            </div>
+
+            <div class="service-group">
+              <div class="service-group-title" data-zh="<i class=&quot;fas fa-book-open&quot;></i> 国际期刊审稿人（Journal Reviewers）">
+                <i class="fas fa-book-open"></i> Journal Reviewers
+              </div>
+              <div class="service-pills">
+                <span class="service-pill">IEEE TKDE</span>
+                <span class="service-pill">IEEE TNNLS</span>
+                <span class="service-pill">IEEE/ACM TASLP</span>
+              </div>
+            </div>
+          </div>
         </div>
     </div>
 
@@ -358,10 +432,10 @@
 
     <div class="container">
         <div class="page-header">
-            <h2>Selected Publication List</h2>
+            <h2 data-zh="代表性论文列表">Selected Publication List</h2>
         </div>
 
-        <p style="font-size: 13px; color: #6b7280; margin-bottom: 24px;">
+        <p style="font-size: 13px; color: #6b7280; margin-bottom: 24px;" data-zh="完整论文列表请见 <a href=&quot;https://scholar.google.com/citations?hl=en&amp;user=sIts5VgAAAAJ&amp;view_op=list_works&amp;sortby=pubdate&quot; style=&quot;color: #0ea5e9; text-decoration: none;&quot;>Google Scholar</a>。（*共同第一作者，#通讯作者）">
           See full list at <a href="https://scholar.google.com/citations?hl=en&user=sIts5VgAAAAJ&view_op=list_works&sortby=pubdate" style="color: #0ea5e9; text-decoration: none;">Google Scholar</a>. 
           (*equal contribution, #corresponding author)
         </p>
@@ -631,12 +705,12 @@
 
     <div class="container">
         <div class="contact-section">
-            <h3>Contact</h3>
+            <h3 data-zh="联系方式">Contact</h3>
             <p>
               <i class="fas fa-envelope"></i> <a href="mailto:xuchengjin@dataarctech.com">xuchengjin@dataarctech.com</a> / <a href="mailto:xuchengjin@idea.edu.cn">xuchengjin@idea.edu.cn</a><br>
-              <i class="fas fa-map-marker-alt"></i> Room 3901, Building 1, Changfu Jinmao Mansion, No. 5 Shi Hua Road, Futian District, Shenzhen
+              <span data-zh="<i class=&quot;fas fa-map-marker-alt&quot;></i> 深圳市南山区梦海大道 5033 号卓越前海壹号 T1 栋 1106-1107"><i class="fas fa-map-marker-alt"></i> Room 1106-1107, Tower T1, One Excellence (Zhuoyue Qianhai No. 1), No. 5033 Menghai Avenue, Nanshan District, Shenzhen</span>
             </p>
-            <a href="mailto:xuchengjin@dataarctech.com" class="contact-email">
+            <a href="mailto:xuchengjin@dataarctech.com" class="contact-email" data-zh="<i class=&quot;fas fa-paper-plane&quot;></i> 发送邮件">
               <i class="fas fa-paper-plane"></i> Send Email
             </a>
         </div>
@@ -646,7 +720,7 @@
 
     <footer>
         <div class="container text-center">
-          <p class="text-muted" style="font-size: 12px;">
+          <p class="text-muted" style="font-size: 12px;" data-zh="&copy; 2026 徐铖晋（Chengjin Xu）. 极简学术风格个人主页。">
             &copy; 2026 Chengjin Xu. Built with Academic Minimalist Style.
           </p>
         </div>
@@ -655,5 +729,57 @@
     <!-- Bootstrap core JavaScript -->
     <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
     <script src="dist/js/bootstrap.min.js"></script>
+
+    <!-- Bilingual Toggle (Default: English, Switchable to Chinese) -->
+    <script>
+      (function () {
+        var TITLES = {
+          en: "Chengjin Xu (徐铖晋) - Personal Homepage & Academic CV",
+          zh: "徐铖晋 - 个人主页与学术简历"
+        };
+
+        function applyLanguage(lang) {
+          var target = lang === "zh" ? "zh" : "en";
+          document.documentElement.lang = target === "zh" ? "zh-CN" : "en";
+          document.title = TITLES[target];
+
+          var elements = document.querySelectorAll("[data-zh]");
+          for (var i = 0; i < elements.length; i++) {
+            var el = elements[i];
+            if (typeof el.dataset.en === "undefined") {
+              el.dataset.en = el.innerHTML;
+            }
+            el.innerHTML = target === "zh" ? el.dataset.zh : el.dataset.en;
+          }
+
+          var btnLabel = document.getElementById("lang-toggle-label");
+          if (btnLabel) {
+            btnLabel.textContent = target === "zh" ? "EN" : "中文";
+          }
+
+          try {
+            localStorage.setItem("site_lang", target);
+          } catch (e) {}
+        }
+
+        window.toggleLanguage = function () {
+          var current = "en";
+          try {
+            current = localStorage.getItem("site_lang") || "en";
+          } catch (e) {}
+          applyLanguage(current === "zh" ? "en" : "zh");
+        };
+
+        document.addEventListener("DOMContentLoaded", function () {
+          var saved = "en";
+          try {
+            saved = localStorage.getItem("site_lang") || "en";
+          } catch (e) {}
+          if (saved === "zh") {
+            applyLanguage("zh");
+          }
+        });
+      })();
+    </script>
   </body>
 </html>
