@@ -20,6 +20,7 @@ from .html_updater import (
     extract_existing_publications,
     insert_news_items,
     insert_publications,
+    strip_findings_label,
     update_github_star_badges,
     update_paper_citation_badges,
     update_scholar_metrics,
@@ -108,13 +109,21 @@ def _notice_to_pub_and_news(
 
 
 def _clean_scholar_venue(venue: str) -> str:
-    """Strip truncated page numbers/ellipses that Google Scholar appends to venues."""
-    cleaned = venue.replace("\u00a0", " ").strip()
-    # Remove trailing page ranges / ellipses like ", 6656-6671, 2026" or ", 14892 …, 2026"
+    """Strip truncated page numbers/ellipses and 'Findings' from Google Scholar venues."""
     import re
+    cleaned = venue.replace("\u00a0", " ").strip()
     cleaned = re.sub(r",?\s*\d+\s*[–-]\s*\d+\s*(,\s*20\d{2})?$", r"\1", cleaned)
     cleaned = re.sub(r",?\s*\d+\s*…\s*(,\s*20\d{2})?$", r"\1", cleaned)
-    return cleaned.strip(" ,")
+    return strip_findings_label(cleaned).strip(" ,")
+
+
+def _venue_group_key(venue: str, year: int) -> str:
+    """Group key for merging multiple papers accepted to the SAME conference & year."""
+    low = (venue or "").lower()
+    for name in ("iclr", "neurips", "icml", "acl", "emnlp", "naacl", "eacl", "www", "aaai", "kdd", "sigir", "tkde", "log"):
+        if name in low:
+            return f"{name}-{year}"
+    return f"{low.strip()}-{year}"
 
 
 def _discover_new_scholar_papers(
@@ -243,20 +252,32 @@ def run_pipeline(args: argparse.Namespace) -> int:
 
             scholar_new = _discover_new_scholar_papers(profile, existing_pubs, config)
             new_pubs.extend(scholar_new)
+            # Group newly discovered papers by (conference, year): merge same-conference papers,
+            # keep different conferences as separate News items, and never mention 'Findings'.
+            grouped: Dict[str, List[PublicationEntry]] = {}
             for pub in scholar_new:
-                short_safe = html_lib.escape(pub.title.split(":")[0].strip() or pub.title)
-                venue_safe = html_lib.escape(pub.venue_full)
-                title_link = (
-                    f'<a href="{html_lib.escape(pub.pdf_url)}">{short_safe}</a>'
-                    if pub.pdf_url
-                    else f'<a href="#">{short_safe}</a>'
-                )
-                new_news.append(
-                    NewsEntry(
-                        date=datetime.now().strftime("%Y.%m"),
-                        html_text=f"{title_link} was accepted to {venue_safe}.",
-                        source="Google Scholar",
+                key = _venue_group_key(pub.venue_full, pub.year)
+                grouped.setdefault(key, []).append(pub)
+            today_ym = datetime.now().strftime("%Y.%m")
+            for group_pubs in grouped.values():
+                venue_safe = html_lib.escape(strip_findings_label(group_pubs[0].venue_full))
+                links = []
+                for p in group_pubs:
+                    short_safe = html_lib.escape(p.title.split(":")[0].strip() or p.title)
+                    links.append(
+                        f'<a href="{html_lib.escape(p.pdf_url)}">{short_safe}</a>'
+                        if p.pdf_url
+                        else f'<a href="#">{short_safe}</a>'
                     )
+                if len(links) == 1:
+                    news_html = f"{links[0]} was accepted to {venue_safe}."
+                elif len(links) == 2:
+                    news_html = f"Two papers, {links[0]} and {links[1]}, were accepted to {venue_safe}."
+                else:
+                    joined = ", ".join(links[:-1]) + f", and {links[-1]}"
+                    news_html = f"{len(links)} papers were accepted to {venue_safe}: {joined}."
+                new_news.append(
+                    NewsEntry(date=today_ym, html_text=news_html, source="Google Scholar")
                 )
 
             state["last_scholar_stats"] = {

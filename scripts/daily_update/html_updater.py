@@ -61,6 +61,21 @@ def format_stars_compact(stars: int) -> str:
     return f"{stars}"
 
 
+def strip_findings_label(text: str) -> str:
+    """Remove 'Findings' wording from venue/news text per homepage style preference."""
+    cleaned = re.sub(
+        r"Findings of the Association for Computational Linguistics:\s*",
+        "",
+        text or "",
+        flags=re.IGNORECASE,
+    )
+    cleaned = re.sub(r"\s*\(\s*Findings\s*\)", "", cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(r"\bFindings\b", "", cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(r"\s{2,}", " ", cleaned)
+    cleaned = re.sub(r"\s+([,.)])", r"\1", cleaned)
+    return cleaned.strip(" ,")
+
+
 def bold_author_name(authors: str, target: str = "Chengjin Xu") -> str:
     """Wrap Chengjin Xu (or variants like Cheng-Jin Xu / C Xu) in <b>...</b>."""
     if not authors:
@@ -284,7 +299,7 @@ def insert_publications(
         if authors_html and not authors_html.endswith("."):
             authors_html += "."
         title_safe = html_lib.escape(pub.title.rstrip("."))
-        venue_safe = html_lib.escape(pub.venue_full.rstrip("."))
+        venue_safe = html_lib.escape(strip_findings_label(pub.venue_full).rstrip("."))
 
         links: List[str] = []
         if pub.pdf_url:
