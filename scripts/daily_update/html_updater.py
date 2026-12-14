@@ -321,20 +321,18 @@ def insert_publications(
             f"        </div>\n"
         )
 
-        # Insert under the first publication-year header (e.g. 2025-2026) or create a new year header if year >= 2027
-        target_marker = '<div class="publication-year">2025-2026</div>'
-        if pub.year >= 2027:
-            year_header = f'<div class="publication-year">{pub.year}</div>'
-            if year_header in updated:
-                updated = updated.replace(year_header, year_header + block, 1)
-            elif target_marker in updated:
-                updated = updated.replace(
-                    target_marker,
-                    f"{year_header}{block}\n        {target_marker}",
-                    1,
-                )
-        elif target_marker in updated:
-            updated = updated.replace(target_marker, target_marker + block, 1)
+        # Insert under the matching year header, or create a new year header above the first existing year
+        year_header = f'<div class="publication-year">{pub.year}</div>'
+        first_year_match = re.search(r'<div class="publication-year">[^<]+</div>', updated)
+        if year_header in updated:
+            updated = updated.replace(year_header, year_header + block, 1)
+        elif first_year_match:
+            first_hdr = first_year_match.group(0)
+            updated = updated.replace(
+                first_hdr,
+                f"{year_header}{block}\n        {first_hdr}",
+                1,
+            )
         else:
             skipped.append(f"Could not find publication insertion marker for: {pub.title}")
             continue
