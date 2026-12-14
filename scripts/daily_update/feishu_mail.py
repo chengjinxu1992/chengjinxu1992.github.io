@@ -3,8 +3,12 @@
 from __future__ import annotations
 
 import base64
+import json
 import logging
+import os
 import re
+import shutil
+import subprocess
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional, Set
@@ -281,6 +285,103 @@ class FeishuMailClient:
         )
 
 
+def _find_lark_cli() -> Optional[str]:
+    """Locate lark-cli binary (checking ~/.local/node/bin and standard PATH)."""
+    candidates = [
+        os.path.expanduser("~/.local/node/bin/lark-cli"),
+        "/opt/homebrew/bin/lark-cli",
+        "/usr/local/bin/lark-cli",
+    ]
+    for path in candidates:
+        if os.path.isfile(path) and os.access(path, os.X_OK):
+            return path
+    return shutil.which("lark-cli")
+
+
+class LarkCLIMailClient:
+    """Feishu Mail client backed by the locally authenticated `lark-cli`."""
+
+    def __init__(self, config: Config, binary_path: str, timeout: int = 25) -> None:
+        self.config = config
+        self.binary_path = binary_path
+        self.timeout = timeout
+
+    def _run_api(self, path: str, params: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+        env = os.environ.copy()
+        node_bin = os.path.dirname(self.binary_path)
+        env["PATH"] = f"{node_bin}:{env.get('PATH', '')}"
+
+        cmd = [self.binary_path, "api", "GET", path, "--as", "bot"]
+        if params:
+            cmd.extend(["--params", json.dumps(params)])
+
+        proc = subprocess.run(
+            cmd, capture_output=True, text=True, timeout=self.timeout, env=env
+        )
+        out = proc.stdout.strip()
+        if not out:
+            raise RuntimeError(proc.stderr.strip() or f"lark-cli exited with {proc.returncode}")
+        data = json.loads(out)
+        if data.get("ok") is False:
+            err = data.get("error", {})
+            raise RuntimeError(
+                f"lark-cli error ({err.get('code', '')}): {err.get('message', '')}"
+            )
+        return data
+
+    def list_message_ids(self, max_messages: int = 40) -> List[str]:
+        mailbox = self.config.feishu_user_mailbox_id
+        path = f"/open-apis/mail/v1/user_mailboxes/{mailbox}/messages"
+        ids: List[str] = []
+        page_token: Optional[str] = None
+
+        while len(ids) < max_messages:
+            page_size = min(20, max_messages - len(ids))
+            params: Dict[str, Any] = {"page_size": page_size, "folder_id": "INBOX"}
+            if page_token:
+                params["page_token"] = page_token
+            payload = self._run_api(path, params=params)
+            data = payload.get("data", {})
+            ids.extend(data.get("items", []))
+            if not data.get("has_more") or not data.get("page_token"):
+                break
+            page_token = data["page_token"]
+        return ids
+
+    def get_message(self, message_id: str) -> Optional[MailMessage]:
+        mailbox = self.config.feishu_user_mailbox_id
+        path = f"/open-apis/mail/v1/user_mailboxes/{mailbox}/messages/{message_id}"
+        payload = self._run_api(path)
+        msg = payload.get("data", {}).get("message", {})
+        if not msg:
+            return None
+
+        subject = msg.get("subject", "")
+        head_from = msg.get("head_from", {})
+        sender = f"{head_from.get('name', '')} <{head_from.get('mail_address', '')}>".strip()
+        internal_ts = msg.get("internal_date")
+        if internal_ts:
+            try:
+                dt = datetime.fromtimestamp(int(internal_ts) / 1000.0, tz=timezone.utc)
+                date_str = dt.strftime("%Y-%m-%d")
+            except Exception:
+                date_str = str(internal_ts)
+        else:
+            date_str = datetime.now().strftime("%Y-%m-%d")
+
+        plain = _decode_base64url(msg.get("body_plain_text", ""))
+        if not plain:
+            plain = _html_to_text(_decode_base64url(msg.get("body_html", "")))
+
+        return MailMessage(
+            message_id=message_id,
+            subject=subject,
+            sender=sender,
+            date_str=date_str,
+            body_text=plain,
+        )
+
+
 def fetch_acceptance_notices(
     config: Config,
     llm: LLMClient,
@@ -288,16 +389,21 @@ def fetch_acceptance_notices(
 ) -> tuple[List[AcceptedPaperNotice], List[str], str]:
     """Scan Feishu Mail for new paper acceptance emails.
 
-    Returns (accepted_notices, newly_scanned_message_ids, status_note).
+    Uses direct Feishu Open API when FEISHU_APP_ID/SECRET are set, otherwise
+    automatically falls back to the locally authenticated `lark-cli`.
     """
-    if not config.has_feishu:
-        return (
-            [],
-            [],
-            "Feishu Mail skipped (FEISHU_APP_ID / FEISHU_APP_SECRET not configured).",
-        )
-
-    client = FeishuMailClient(config)
+    client: Any
+    if config.has_feishu:
+        client = FeishuMailClient(config)
+    else:
+        lark_bin = _find_lark_cli()
+        if not lark_bin:
+            return (
+                [],
+                [],
+                "Feishu Mail skipped (neither FEISHU_APP_ID/SECRET nor lark-cli found).",
+            )
+        client = LarkCLIMailClient(config, lark_bin)
     notices: List[AcceptedPaperNotice] = []
     scanned_ids: List[str] = []
 
