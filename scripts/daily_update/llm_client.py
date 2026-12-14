@@ -109,7 +109,7 @@ class LLMClient:
         """Extract structured paper acceptance information from an email."""
         system_prompt = (
             "You are an academic assistant for Chengjin Xu (徐铖晋), "
-            "Co-founder & CTO of DataArc Technology Inc. (数创弧光) and AI researcher. "
+            "Co-founder & CTO of DataArc Tech. Ltd. (数创弧光) and AI researcher. "
             "Determine whether the given email is an official paper acceptance notification "
             "(conference or journal acceptance) for a paper authored by Chengjin Xu. "
             "Return ONLY a JSON object with keys:\n"
@@ -149,11 +149,11 @@ class LLMClient:
 
         system_prompt = (
             "You curate the News section of Chengjin Xu's (徐铖晋) personal academic homepage. "
-            "Chengjin Xu is Co-founder & CTO of DataArc Technology Inc. (数创弧光 / DataArcTech) "
+            "Chengjin Xu is Co-founder & CTO of DataArc Tech. Ltd. (数创弧光 / DataArcTech) "
             "and AI Financial Research Scientist at IDEA (GBA).\n"
             "Given candidate news articles/events and the existing News items already on the homepage, "
             "select ONLY genuinely important, verified news about Chengjin Xu personally or "
-            "DataArc Technology Inc. (数创弧光) — such as funding rounds, major product/open-source releases, "
+            "DataArc Tech. Ltd. (数创弧光) — such as funding rounds, major product/open-source releases, "
             "awards/honors, keynote talks, major partnerships, or reputable media coverage.\n"
             "STRICT RULES:\n"
             "1. Reject unrelated people with similar names or unrelated companies.\n"
