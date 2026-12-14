@@ -38,6 +38,11 @@ ACCEPTANCE_KEYWORDS = [
     "接收通知",
     "录取通知",
     "论文录用",
+    "area chair",
+    "program committee",
+    "pc member",
+    "senior pc",
+    "meta-reviewer",
 ]
 
 VENUE_KEYWORDS = [

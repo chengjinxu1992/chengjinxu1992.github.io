@@ -243,6 +243,21 @@ def run_pipeline(args: argparse.Namespace) -> int:
 
             scholar_new = _discover_new_scholar_papers(profile, existing_pubs, config)
             new_pubs.extend(scholar_new)
+            for pub in scholar_new:
+                short_safe = html_lib.escape(pub.title.split(":")[0].strip() or pub.title)
+                venue_safe = html_lib.escape(pub.venue_full)
+                title_link = (
+                    f'<a href="{html_lib.escape(pub.pdf_url)}">{short_safe}</a>'
+                    if pub.pdf_url
+                    else f'<a href="#">{short_safe}</a>'
+                )
+                new_news.append(
+                    NewsEntry(
+                        date=datetime.now().strftime("%Y.%m"),
+                        html_text=f"{title_link} was accepted to {venue_safe}.",
+                        source="Google Scholar",
+                    )
+                )
 
             state["last_scholar_stats"] = {
                 "source": profile.source,
