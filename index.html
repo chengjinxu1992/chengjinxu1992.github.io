@@ -172,7 +172,7 @@
             <div class="research-icon">
               <i class="fas fa-brain"></i>
             </div>
-            <h3 class="research-title" data-zh="知识驱动大语言模型（Knowledge-driven LLMs）">Knowledge-driven LLMs</h3>
+            <h3 class="research-title" data-zh="知识驱动大模型与智能体（Knowledge-driven LLMs &amp; Agents）">Knowledge-driven LLMs &amp; Agents</h3>
           </div>
           
           <div class="research-content">
@@ -181,16 +181,16 @@
             </div>
             
             <div class="research-text">
-              <p data-zh="大语言模型已成为自然语言处理领域的核心基石，在文本生成与理解等任务中表现卓越。然而在知识密集型场景下，大模型仍面临可解释性不足、安全性隐患、幻觉问题、知识过时及深度推理能力受限等挑战。">
-                LLMs have become indispensable in the field of natural language processing, excelling in various reasoning tasks such as text generation and understanding. Despite their remarkable performance, these models encounter challenges related to explainability, safety, hallucination, out-of-date knowledge, and deep reasoning capabilities, particularly when dealing with knowledge-intensive tasks.
+              <p data-zh="大语言模型在复杂推理与知识密集型任务中仍面临幻觉、知识过时、可解释性不足及深层推理受限等挑战。我们的研究探索以「知识驱动的大模型推理与智能体」破解这些瓶颈，使大模型能够与外部知识环境（知识图谱、文档语料、多模态数据与仿真环境）深度交互并动态演化上下文。">
+                Despite remarkable advances, LLMs still face key challenges in hallucination, out-of-date knowledge, explainability, and deep reasoning on knowledge-intensive tasks. Our research explores knowledge-driven LLM reasoning and agentic frameworks that enable models to actively interact with external knowledge environments—including knowledge graphs, textual corpora, multimodal documents, and domain simulators—to retrieve and evolve structured context.
               </p>
               
-              <p data-zh="我们的研究探索以「知识驱动的大模型推理」来破解上述瓶颈：让大模型与外部知识环境（如知识图谱、文档语料、数据库、代码库等）进行主动交互与迭代检索，从而显著增强模型的理解与推理能力。">
-                Our research delves into the potential of knowledge-driven LLM reasoning as a promising approach to address these limitations. More specifically, knowledge-driven LLM reasoning leverages LLMs to interact with the external environment (consisting of a variety of knowledge sources, e.g., KGs, textual corpus, databases, code repositories) and retrieve necessary knowledge to enhance the understanding and generation capabilities of LLMs.
+              <p data-zh="围绕结构化知识推理，我们持续推进 <strong>Think-on-Graph</strong> 系列工作：率先提出 <a href=&quot;https://arxiv.org/pdf/2307.07697.pdf&quot;>ToG (ICLR'24)</a>，进一步发展出融合非结构化文档与知识图谱的混合 RAG 框架 <a href=&quot;https://arxiv.org/abs/2407.10805&quot;>Think-on-Graph 2.0 (ICLR'25)</a>，以及面向异构图的多智能体双演化上下文检索框架 <a href=&quot;https://arxiv.org/abs/2509.21710&quot;>Think-on-Graph 3.0 (EACL'27)</a>；在多模态与金融场景中，提出了知识增强多模态重排 <a href=&quot;https://doi.org/10.18653/v1/2025.findings-emnlp.432&quot;>VLM Is a Strong Reranker (EMNLP'25)</a> 与检索增强市场模拟器 <a href=&quot;https://arxiv.org/abs/2503.17909&quot;>Financial Wind Tunnel (WWW'26)</a>。">
+                Centering on structured knowledge reasoning, we have pioneered the <strong>Think-on-Graph</strong> series: starting with <a href="https://arxiv.org/pdf/2307.07697.pdf">ToG (ICLR'24)</a>, advancing to <a href="https://arxiv.org/abs/2407.10805">Think-on-Graph 2.0 (ICLR'25)</a> for hybrid RAG over documents and knowledge graphs, and extending to <a href="https://arxiv.org/abs/2509.21710">Think-on-Graph 3.0 (EACL'27)</a> for multi-agent dual-evolving context retrieval over heterogeneous graphs. We further expand this paradigm to multimodal RAG (<a href="https://doi.org/10.18653/v1/2025.findings-emnlp.432">VLM Is a Strong Reranker, EMNLP'25</a>) and domain simulation (<a href="https://arxiv.org/abs/2503.17909">Financial Wind Tunnel, WWW'26</a>).
               </p>
               
-              <p data-zh="我们先后提出了 <a href=&quot;https://arxiv.org/pdf/2307.07697.pdf&quot;>Think-on-Graph (ICLR'24)</a>、<a href=&quot;https://arxiv.org/abs/2407.10805&quot;>Think-on-Graph 2.0 (ICLR'25)</a>（融合非结构化文档与结构化知识图谱的混合 RAG 框架），以及 <a href=&quot;https://arxiv.org/abs/2509.21710&quot;>Think-on-Graph 3.0 (EACL'27)</a>（面向异构图的多智能体双演化上下文检索框架）。">
-                Among various knowledge sources, KGs offer structured, explicit, and editable representations of knowledge. We first propose an algorithmic framework "Think-on-Graph" (<a href="https://arxiv.org/pdf/2307.07697.pdf">ToG (ICLR'24)</a>). Building upon ToG, we introduce <a href="https://arxiv.org/abs/2407.10805">Think-on-Graph 2.0 (ICLR'25)</a>, a hybrid RAG framework that iteratively retrieves information from both unstructured documents and structured knowledge graphs, and <a href="https://arxiv.org/abs/2509.21710">Think-on-Graph 3.0 (EACL'27)</a>, which enables adaptive multi-agent dual-evolving context retrieval over heterogeneous graphs.
+              <p data-zh="与此同时，我们系统性研究了大模型智能体评测与鲁棒性问题，发表了高引综述 <a href=&quot;https://www.cell.com/the-innovation/fulltext/S2666-6758(25)00456-4&quot;>A Survey on LLM-as-a-Judge (The Innovation, 2900+ 引用)</a>，并提出了智能体交互式动态评测框架 <strong>JudgeAgent (ACL'26)</strong> 及针对推理模型冲突脆弱性的安全分析工作 <a href=&quot;https://arxiv.org/abs/2604.09750v1&quot;>Conflicts Make Large Reasoning Models Vulnerable to Attacks (ACL'26)</a>。">
+                In parallel, we investigate reliable LLM evaluation and reasoning robustness—co-authoring the widely cited <a href="https://www.cell.com/the-innovation/fulltext/S2666-6758(25)00456-4">A Survey on LLM-as-a-Judge (The Innovation, 2900+ citations)</a>, introducing agent-as-interviewer dynamic evaluation in <strong>JudgeAgent (ACL'26)</strong>, and analyzing reasoning-model vulnerability in <a href="https://arxiv.org/abs/2604.09750v1">Conflicts Make Large Reasoning Models Vulnerable to Attacks (ACL'26)</a>.
               </p>
             </div>
           </div>
@@ -210,16 +210,16 @@
             </div>
             
             <div class="research-text">
-              <p data-zh="在高质量真实语料受限或涉及隐私合规的领域中，合成数据已成为训练与持续提升大模型能力的关键技术，能够有效缓解数据稀缺并兼顾数据隐私安全。">
-                Synthetic data has emerged as a critical technology for training and improving large language models, especially when dealing with limited or proprietary data. High-quality synthetic data can significantly enhance model performance while addressing privacy concerns and data scarcity issues.
+              <p data-zh="随着互联网高质量真实语料逼近枯竭、隐私与垂类数据稀缺问题日益凸显，合成数据已成为驱动大模型继续预训练、指令微调（SFT）与强化学习（RL）能力跃升的核心引擎。">
+                As high-quality public web corpora approach exhaustion and enterprise domains face strict privacy and data-scarcity constraints, synthetic data has become a core driver for scaling foundation models across continual pretraining, supervised fine-tuning (SFT), and reinforcement learning (RL).
               </p>
               
-              <p data-zh="我们聚焦基于知识图谱的高质量合成数据生成框架，提出了 <a href=&quot;https://arxiv.org/abs/2505.00979&quot;>Synthesize-on-Graph (SoG)</a>，利用跨文档知识关联高效合成高密度训练语料。">
-                Our research focuses on developing advanced synthetic data generation frameworks that leverage knowledge graphs to create more accurate and contextually rich training data. We propose <a href="https://arxiv.org/abs/2505.00979">Synthesize-on-Graph (SoG)</a>, a novel framework that incorporates cross-document knowledge associations for efficient corpus synthesis.
+              <p data-zh="在知识驱动与隐私合规的数据合成方面，我们提出了基于跨文档知识图谱关联的继续预训练语料合成框架 <a href=&quot;https://arxiv.org/abs/2505.00979&quot;>Synthesize-on-Graph (LoG'26)</a>，以及面向隐私保护大模型的<a href=&quot;https://arxiv.org/abs/2601.05635&quot;>加密合成数据继续预训练 (EACL'26)</a>；在推理数据合成与高效筛选方面，提出了长上下文忠实推理数据合成 <a href=&quot;https://arxiv.org/abs/2502.12583&quot;>LongFaith (ACL'25)</a>、长思维链指令数据高效筛选 <a href=&quot;https://arxiv.org/abs/2505.17266v3&quot;>Select2Reason (ACL'26)</a> 及基于强化学习的推理模型 <strong>SQL-R1 (NeurIPS'25)</strong>。">
+                For knowledge-driven and privacy-preserving pretraining, we proposed <a href="https://arxiv.org/abs/2505.00979">Synthesize-on-Graph (LoG'26)</a> for cross-document KG-guided corpus synthesis and <a href="https://arxiv.org/abs/2601.05635">Continual Pretraining on Encrypted Synthetic Data (EACL'26)</a>. For post-training reasoning, we introduced <a href="https://arxiv.org/abs/2502.12583">LongFaith (ACL'25)</a> for faithful long-context reasoning synthesis, <a href="https://arxiv.org/abs/2505.17266v3">Select2Reason (ACL'26)</a> for efficient long-CoT instruction data selection, and <strong>SQL-R1 (NeurIPS'25)</strong> for RL-driven reasoning.
               </p>
               
-              <p data-zh="针对大模型长上下文推理难题，我们提出了 <a href=&quot;https://arxiv.org/abs/2502.12583&quot;>LongFaith (ACL'25)</a> 以合成高忠实度长文本推理指令数据；同时探索了面向隐私保护的<a href=&quot;https://arxiv.org/abs/2601.05635&quot;>加密合成数据继续预训练</a>方案。">
-                To address the challenge of long-context reasoning in LLMs, we introduce <a href="https://arxiv.org/abs/2502.12583">LongFaith (ACL'25)</a>, which focuses on synthesizing faithful long-context reasoning instruction datasets. Furthermore, we explore privacy-preserving approaches through <a href="https://arxiv.org/abs/2601.05635">continual pretraining on encrypted synthetic data</a>.
+              <p data-zh="为将前沿算法转化为工业级生产力，我们依托数创弧光开源了多路径、多模态、多语种闭环合成数据平台 <a href=&quot;https://github.com/DataArcTech/DataArc-SynData-Toolkit&quot;>DataArc-SynData-Toolkit</a>（<a href=&quot;https://arxiv.org/abs/2605.08138v1&quot;>ACL'26 Demo Track</a>，GitHub 1.7k+ Stars），系统性支持金融、高端制造与海外小语种等场景的大模型数据生产。">
+                To bridge research and industrial deployment, we open-sourced <a href="https://github.com/DataArcTech/DataArc-SynData-Toolkit">DataArc-SynData-Toolkit</a> (<a href="https://arxiv.org/abs/2605.08138v1">ACL'26 Demo Track</a>, 1.7k+ GitHub stars)—a unified closed-loop platform for multi-path, multimodal, and multilingual synthetic data generation powering <strong>DataArc Tech. Ltd. (数创弧光)</strong> across enterprise and global AI markets.
               </p>
             </div>
           </div>
@@ -673,7 +673,7 @@
           </li>
         </div>
 
-        <div class="publication-year">2022 and prior</div>
+        <div class="publication-year" data-zh="2023 年及以前">2023 and prior</div>
 
         <div class="publication-item">
           <li><b>Chengjin Xu</b>, Fenglong Su, Bo Xiong, Jens Lehmann.
