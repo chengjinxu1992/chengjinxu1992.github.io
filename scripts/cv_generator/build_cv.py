@@ -127,7 +127,7 @@ CLASSIC_JOURNAL_PUBS = [
 SHARED_CSS = """
 @page {
   size: A4;
-  margin: 14mm 15mm 14mm 15mm;
+  margin: 15mm 16mm 15mm 16mm;
 }
 * {
   box-sizing: border-box;
@@ -135,75 +135,57 @@ SHARED_CSS = """
   padding: 0;
 }
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  color: #1f2937;
-  font-size: 9.6pt;
-  line-height: 1.52;
+  font-family: "Times New Roman", Georgia, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", serif;
+  color: #111111;
+  font-size: 9.8pt;
+  line-height: 1.5;
   background: #ffffff;
 }
 a {
-  color: #1d4ed8;
-  text-decoration: none;
+  color: #111111;
+  text-decoration: underline;
+  text-decoration-color: #9ca3af;
+  text-underline-offset: 2px;
 }
 .header {
   display: flex;
   justify-content: space-between;
-  align-items: flex-end;
-  border-bottom: 2.5px solid #1e3a8a;
+  align-items: flex-start;
   padding-bottom: 10px;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
+  border-bottom: 1.8px solid #111111;
 }
 .header-left h1 {
   font-size: 22pt;
-  font-weight: 800;
-  color: #1e3a8a;
-  letter-spacing: -0.3px;
+  font-weight: 700;
+  color: #000000;
+  letter-spacing: 0.2px;
   line-height: 1.15;
 }
 .header-left .subtitle {
-  font-size: 10.2pt;
-  font-weight: 600;
-  color: #334155;
-  margin-top: 4px;
+  font-size: 9.8pt;
+  font-weight: 500;
+  color: #333333;
+  margin-top: 5px;
 }
 .header-right {
   text-align: right;
-  font-size: 8.8pt;
-  color: #475569;
+  font-size: 9pt;
+  color: #222222;
   line-height: 1.55;
 }
-.metrics-bar {
-  display: flex;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin-bottom: 14px;
-}
-.metric-pill {
-  background: #eff6ff;
-  border: 1px solid #bfdbfe;
-  color: #1e3a8a;
-  padding: 3px 10px;
-  border-radius: 999px;
-  font-size: 8.5pt;
-  font-weight: 600;
-}
-.metric-pill.gold {
-  background: #fffbeb;
-  border-color: #fde68a;
-  color: #92400e;
-}
 section {
-  margin-bottom: 13px;
+  margin-bottom: 12px;
 }
 h2 {
-  font-size: 11.5pt;
+  font-size: 11.2pt;
   font-weight: 700;
-  color: #1e3a8a;
+  color: #000000;
   text-transform: uppercase;
-  letter-spacing: 0.5px;
-  border-bottom: 1.2px solid #cbd5e1;
-  padding-bottom: 3px;
-  margin-bottom: 8px;
+  letter-spacing: 0.6px;
+  border-bottom: 1.2px solid #111111;
+  padding-bottom: 2.5px;
+  margin-bottom: 7px;
   page-break-after: avoid;
 }
 .summary p {
@@ -223,22 +205,24 @@ h2 {
 .entry-org {
   font-size: 10pt;
   font-weight: 700;
-  color: #0f172a;
+  color: #000000;
 }
 .entry-date {
-  font-size: 8.8pt;
-  font-weight: 600;
-  color: #475569;
+  font-size: 9.2pt;
+  font-weight: 700;
+  font-style: italic;
+  color: #222222;
   white-space: nowrap;
 }
 .entry-role {
-  font-size: 9.3pt;
-  font-weight: 600;
-  color: #1e40af;
+  font-size: 9.5pt;
+  font-style: italic;
+  font-weight: 500;
+  color: #222222;
   margin: 1px 0 3px;
 }
 ul.bullets {
-  margin-left: 15px;
+  margin-left: 16px;
   margin-top: 2px;
 }
 ul.bullets li {
@@ -246,17 +230,17 @@ ul.bullets li {
   text-align: justify;
 }
 .pub-group-title {
-  font-size: 9.4pt;
+  font-size: 9.6pt;
   font-weight: 700;
-  color: #334155;
+  color: #000000;
   margin: 7px 0 4px;
   page-break-after: avoid;
 }
 ul.pub-list {
-  margin-left: 15px;
+  margin-left: 16px;
 }
 ul.pub-list li {
-  font-size: 8.8pt;
+  font-size: 9pt;
   line-height: 1.44;
   margin-bottom: 3.5px;
   text-align: justify;
@@ -265,19 +249,20 @@ ul.pub-list li {
 .two-col {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 14px;
+  gap: 16px;
 }
 .note {
-  font-size: 8.3pt;
-  color: #64748b;
+  font-size: 8.6pt;
+  color: #444444;
+  font-style: italic;
   margin-bottom: 5px;
 }
 .footer {
   margin-top: 12px;
   padding-top: 6px;
-  border-top: 1px solid #e2e8f0;
+  border-top: 0.8px solid #bbbbbb;
   font-size: 8pt;
-  color: #94a3b8;
+  color: #555555;
   display: flex;
   justify-content: space-between;
 }
@@ -316,14 +301,6 @@ def render_cv_en(data: Dict[str, object]) -> str:
       <div><a href="mailto:xuchengjin@dataarctech.com">xuchengjin@dataarctech.com</a> &nbsp;/&nbsp; <a href="mailto:xuchengjin@idea.edu.cn">xuchengjin@idea.edu.cn</a></div>
       <div>Homepage: <a href="https://chengjinxu1992.github.io/">chengjinxu1992.github.io</a> &nbsp;|&nbsp; <a href="https://scholar.google.com/citations?user=sIts5VgAAAAJ&amp;hl=en">Google Scholar</a></div>
     </div>
-  </div>
-
-  <div class="metrics-bar">
-    <span class="metric-pill gold">Huawei "Genius Youth" Program</span>
-    <span class="metric-pill gold">Area Chair: ACL 2026 &amp; WWW 2027</span>
-    <span class="metric-pill">{data['papers']} Papers (30+ First/Corr.)</span>
-    <span class="metric-pill">{data['citations']} Citations (h-index: {data['h_index']}, i10: {data['i10_index']})</span>
-    <span class="metric-pill">Shenzhen Pengcheng Peacock Plan (Cat. B)</span>
   </div>
 
   <section class="summary">
@@ -483,7 +460,7 @@ def render_cv_zh(data: Dict[str, object]) -> str:
 <body>
   <div class="header">
     <div class="header-left">
-      <h1>徐铖晋 <span style="font-size:13pt;font-weight:600;color:#475569;">(Chengjin Xu)</span></h1>
+      <h1>徐铖晋 <span style="font-size:13pt;font-weight:500;color:#333333;">(Chengjin Xu)</span></h1>
       <div class="subtitle">数创弧光（DataArc Tech. Ltd.）联合创始人兼 CTO &nbsp;|&nbsp; IDEA 研究院 AI 金融研究科学家</div>
     </div>
     <div class="header-right">
@@ -491,14 +468,6 @@ def render_cv_zh(data: Dict[str, object]) -> str:
       <div>邮箱：<a href="mailto:xuchengjin@dataarctech.com">xuchengjin@dataarctech.com</a> / <a href="mailto:xuchengjin@idea.edu.cn">xuchengjin@idea.edu.cn</a></div>
       <div>主页：<a href="https://chengjinxu1992.github.io/">chengjinxu1992.github.io</a> &nbsp;|&nbsp; <a href="https://scholar.google.com/citations?user=sIts5VgAAAAJ&amp;hl=en">Google Scholar</a></div>
     </div>
-  </div>
-
-  <div class="metrics-bar">
-    <span class="metric-pill gold">华为「天才少年」计划</span>
-    <span class="metric-pill gold">ACL 2026 &amp; WWW 2027 领域主席（Area Chair）</span>
-    <span class="metric-pill">论文 {data['papers']} 篇（一作/通讯 30+）</span>
-    <span class="metric-pill">谷歌引用 {data['citations']}（h-index: {data['h_index']}, i10: {data['i10_index']}）</span>
-    <span class="metric-pill">深圳「鹏城孔雀计划」B 档人才</span>
   </div>
 
   <section class="summary">
