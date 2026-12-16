@@ -350,9 +350,10 @@ def render_cv_en(data: Dict[str, object]) -> str:
       </div>
       <div class="entry-role">Co-founder &amp; Chief Technology Officer (CTO)</div>
       <ul class="bullets">
-        <li>Lead core product &amp; R&amp;D for knowledge-driven synthetic data platforms (<b>SynData Platform</b>), enterprise dynamic knowledge bases (<b>Living KB</b>), and agentic systems across continual pretraining, SFT, and RL.</li>
-        <li>Open-sourced <b>DataArc-SynData-Toolkit</b> (ACL'26 Demo Track, <b>{data['toolkit_stars']} GitHub stars</b>), a unified closed-loop framework for multi-path, multimodal, and multilingual data synthesis.</li>
-        <li>Direct strategic technical partnerships with universities, research institutes, and enterprise clients in finance, high-end manufacturing, and global low-resource multilingual AI markets; completed multiple rounds of institutional financing.</li>
+        <li><b>Core Product Architecture &amp; R&amp;D:</b> Lead end-to-end architecture and engineering of enterprise dynamic knowledge base products (<b>Living KB</b>), the <b>Agent2Agent Plus</b> multi-agent framework, and the knowledge-driven <b>SynData Platform</b> covering continual pretraining, SFT, and RL data pipelines for agentic applications.</li>
+        <li><b>Open-Source Leadership:</b> Spearheaded the design and release of <b>DataArc-SynData-Toolkit</b> (ACL'26 Demo Track, <b>{data['toolkit_stars']} GitHub stars</b>), a unified closed-loop framework for multi-path, multimodal, and multilingual synthetic data generation and automated quality evaluation.</li>
+        <li><b>Frontier Technical Strategy:</b> Direct the company's core research roadmap across agentic systems, knowledge-driven corpus synthesis, privacy-preserving encrypted synthetic data, and dynamic LLM evaluation (e.g., JudgeAgent, Select2Reason, Financial Wind Tunnel).</li>
+        <li><b>Industry Collaboration &amp; Global Expansion:</b> Lead technical partnerships with leading universities, research institutes, and enterprise customers across finance, high-end manufacturing, and global low-resource multilingual markets (e.g., Middle East &amp; Southeast Asia); successfully closed multiple rounds of institutional financing (Seed, Seed+, and Angel rounds).</li>
       </ul>
     </div>
 
@@ -363,9 +364,11 @@ def render_cv_en(data: Dict[str, object]) -> str:
       </div>
       <div class="entry-role">AI Financial Research Scientist</div>
       <ul class="bullets">
-        <li><b>Synthetic Data for LLMs:</b> Developed full-pipeline synthetic data technologies covering continual pretraining, process-supervised reasoning, and RAG enhancement—outperforming Stanford EntiGraph by 25.4% in performance with ~9x speedup, and achieving &gt;90% alignment with human-annotated CoT data.</li>
-        <li><b>Think-on-Graph (ToG) Series:</b> Co-proposed knowledge-driven LLM reasoning frameworks (ToG ICLR'24, ToG 2.0 ICLR'25, ToG 3.0 EACL'27) with Academician Harry Shum; widely cited by Google, Amazon, and UIUC, featured by People's Daily, with ToG 2.0 achieving 100x faster graph construction than Microsoft GraphRAG.</li>
-        <li><b>Context Graphs &amp; Financial LLMs:</b> Proposed Context Graphs bridging graph and vector databases; led construction of a 300M-entity / 500M-relation financial behavior KG and collaborated with SAIF (SJTU) to build a financial LLM outperforming GPT-4 on CPA, CFA, and FinEval benchmarks.</li>
+        <li><b>Full-Pipeline Synthetic Data for LLMs:</b> Developed synthetic data algorithms spanning continual pretraining, RL post-training, and RAG enhancement. Our pretraining synthesis framework outperformed Stanford's EntiGraph by <b>25.4%</b> in downstream performance with nearly <b>9x</b> higher efficiency; process-supervised synthesis achieved <b>&gt;90%</b> alignment with human-annotated CoT reasoning data; synthetic-data-enhanced RAG reached a <b>93%</b> answer acceptance rate in enterprise PoC evaluations.</li>
+        <li><b>Knowledge-Driven LLM Reasoning (Think-on-Graph Series):</b> Co-proposed Think-on-Graph (ToG ICLR'24, ToG 2.0 ICLR'25, ToG 3.0 EACL'27) with Academician Harry Shum, tightly coupling LLMs with knowledge graphs to improve deep reasoning accuracy, interpretability, and traceability. Widely cited by Google, Amazon, and UIUC and featured by People's Daily; ToG 2.0 achieved <b>100x faster</b> graph construction and higher reasoning accuracy than Microsoft's GraphRAG.</li>
+        <li><b>Context Graphs &amp; Large-Scale Financial Behavior KG:</b> Proposed Context Graphs—indexing graph and vector databases while preserving knowledge metadata as contextual links—eliminating information loss during KG construction. Led construction of a <b>300M-entity, 500M-relation</b> financial behavior KG with an LLM-powered distributed construction pipeline raising entity recognition and knowledge fusion accuracy above <b>90%</b>.</li>
+        <li><b>Financial Knowledge-Driven LLM (with SAIF, Shanghai Jiao Tong University):</b> Led development of a domain-specialized financial LLM targeting financial education, advisory, and investment analysis, integrating retrieval, QA, information extraction, intent recognition, code generation, and tool use. Outperformed <b>GPT-4</b> overall on CPA, CFA, and the FinEval benchmark.</li>
+        <li><b>Temporal Neuro-Symbolic Reasoning &amp; Financial Applications:</b> Developed deep neuro-symbolic temporal knowledge fusion and reasoning models uncovering causal links between economic events and entities, powering financial QA, risk assessment, sentiment factor mining, and financial report analysis systems.</li>
       </ul>
     </div>
 
@@ -376,7 +379,8 @@ def render_cv_en(data: Dict[str, object]) -> str:
       </div>
       <div class="entry-role">Doctoral Researcher</div>
       <ul class="bullets">
-        <li>Conducted foundational research on static/temporal knowledge graph completion, multimodal &amp; time-aware entity alignment, and complex logical reasoning, publishing 20+ papers in top NLP/DM conferences and journals.</li>
+        <li>Researched static and temporal knowledge graph representation learning and reasoning, including rule-based and time-aware KG completion, temporal rule mining, and complex logical query reasoning over temporal KGs.</li>
+        <li>Developed algorithms for time-aware, multimodal, and noise-aware cross-KG entity alignment as well as temporal/event-centric QA systems, publishing <b>20+ papers</b> in top international NLP and DM conferences and journals.</li>
       </ul>
     </div>
 
@@ -387,7 +391,8 @@ def render_cv_en(data: Dict[str, object]) -> str:
       </div>
       <div class="entry-role">Research Assistant</div>
       <ul class="bullets">
-        <li>Participated in NSFC Key Project (No. 61590925) on fiber-optic vibration signal detection and deep pattern recognition (100+ citations per paper, 1 invention patent) and CAS Strategic Priority Research Program on acoustic sensor localization.</li>
+        <li>Participated in NSFC Key Project (No. 61590925) on distributed fiber-optic vibration signal detection and pattern recognition (denoising, time-frequency/wavelet analysis, CNN/RNN), publishing multiple papers (100+ citations per paper), delivering production-validated monitoring software, and obtaining 1 invention patent.</li>
+        <li>Participated in the CAS Strategic Priority Research Program, researching TDOA-based multi-source localization algorithms for acoustic sensor networks.</li>
       </ul>
     </div>
   </section>
@@ -517,9 +522,10 @@ def render_cv_zh(data: Dict[str, object]) -> str:
       </div>
       <div class="entry-role">联合创始人 &amp; CTO</div>
       <ul class="bullets">
-        <li>主导面向大模型与智能体应用的知识驱动合成数据平台（<b>SynData Platform</b>）与企业级动态知识库（<b>Living KB</b>）核心研发，覆盖继续预训练、SFT 与强化学习（RL）全链路。</li>
-        <li>主导开源多路径、多模态、多语种闭环合成数据平台 <b>DataArc-SynData-Toolkit</b>（ACL'26 Demo Track，GitHub 已获 <b>{data['toolkit_stars']} Stars</b>）。</li>
-        <li>统筹公司前沿技术（智能体与合成数据）研究以及与高校、研究院和海内外企业（金融、高端制造、中东等小语种市场）的技术合作与落地；公司已连续完成多轮机构融资。</li>
+        <li><b>核心产品架构与研发：</b>负责面向智能体应用的企业级动态知识库产品（<b>Living KB</b>）、<b>Agent2Agent Plus</b> 多智能体框架以及知识驱动合成数据平台（<b>SynData Platform</b>）的整体研发，覆盖大模型继续预训练、SFT 与强化学习（RL）全阶段数据生产与评测闭环。</li>
+        <li><b>开源生态建设：</b>主导开源多路径、多模态、多语种闭环合成数据平台 <b>DataArc-SynData-Toolkit</b>（ACL'26 Demo Track，GitHub 已获 <b>{data['toolkit_stars']} Stars</b>），将前沿合成数据算法转化为标准工业级工具链。</li>
+        <li><b>前沿技术领导：</b>领导公司在智能体系统、知识驱动语料合成、隐私保护加密合成数据以及大模型动态评测等核心方向的技术攻关与论文产出。</li>
+        <li><b>产学研合作与商业落地：</b>统筹公司与高校、研究院及海内外头部企业（金融、高端制造、中东及东南亚等小语种高 AI 需求市场）的技术合作与商业化落地；公司已连续完成种子轮、种子+轮及新一轮等多轮机构融资。</li>
       </ul>
     </div>
 
@@ -530,9 +536,11 @@ def render_cv_zh(data: Dict[str, object]) -> str:
       </div>
       <div class="entry-role">AI 金融研究科学家</div>
       <ul class="bullets">
-        <li><b>大模型合成数据技术：</b>研发覆盖预训练、强化学习与 RAG 增强的全链路合成数据算法；自研预训练合成算法较斯坦福 EntiGraph 性能提升 25.4%、效率提升近 9 倍；过程监督数据合成与人类标注思维链匹配度超 90%。</li>
-        <li><b>知识驱动大模型推理（Think-on-Graph 系列）：</b>与沈向洋院士共同提出 ToG（ICLR'24）、ToG 2.0（ICLR'25）及 ToG 3.0（EACL'27）；被谷歌、亚马逊、UIUC 等广泛引用并获人民日报、新智元报道；ToG 2.0 建图效率较微软 GraphRAG 提升 100 倍。</li>
-        <li><b>语境图谱与金融大模型：</b>提出新一代知识工程技术「语境图谱」，领导构建 3 亿实体 / 5 亿关系金融行为知识图谱；与上海交大高金合作研发金融知识大模型，在 CPA、CFA 及 FinEval 基准上整体超越 GPT-4。</li>
+        <li><b>面向大语言模型的合成数据技术：</b>研发覆盖预训练、强化学习以及检索增强生成（RAG）全链路的合成数据技术。自研合成预训练算法较斯坦福 EntiGraph 性能提升 <b>25.4%</b>、效率提升近 <b>9 倍</b>；自研过程监督数据合成技术与人类标注思维链数据匹配度超 <b>90%</b>；基于合成数据的知识库增强技术在 PoC 阶段实现 <b>93%</b> 回答良品率。</li>
+        <li><b>知识驱动大模型推理算法（Think-on-Graph 系列）：</b>与沈向洋院士共同提出 ToG（ICLR'24）、ToG 2.0（ICLR'25）与 ToG 3.0（EACL'27），以紧耦合方式融合大模型与知识图谱，显著提升深度推理准确性、可解释性与可溯源性。论文被谷歌、亚马逊、UIUC 等机构广泛引用，并获人民日报、新智元报道；ToG 2.0 建图效率较微软 GraphRAG 提升 <b>100 倍</b>且推理精度更高。</li>
+        <li><b>新一代知识工程技术——语境图谱与金融行为知识图谱：</b>提出「语境图谱（Context Graphs）」，通过建立图数据库与向量数据库之间的索引保留知识元数据（语境），解决传统图谱构建效率低与信息丢失问题；领导构建 <b>3 亿实体、5 亿关系</b>金融行为知识图谱，基于大模型的分布式自动构建系统将实体识别与知识融合精度提升至 <b>90% 以上</b>。</li>
+        <li><b>金融知识大语言模型（与上海交大高级金融学院合作）：</b>负责面向金融教育、金融咨询与金融分析三大场景的金融知识大模型研发，支撑知识检索、知识问答、信息抽取、意图识别、代码智能与工具调用，具备金融试题解析、金融分析计算与金融事件分析能力，在 CPA、CFA 及 FinEval 基准上整体超越 <b>GPT-4</b>。</li>
+        <li><b>时态神经符号推理与金融应用落地：</b>研发基于深度学习与神经符号推理的时态知识融合及推理模型，挖掘经济事件与实体间的因果联系，落地金融问答、金融风险评估、新闻情感分析与财报解读等核心业务模块。</li>
       </ul>
     </div>
 
@@ -543,7 +551,8 @@ def render_cv_zh(data: Dict[str, object]) -> str:
       </div>
       <div class="entry-role">博士研究生</div>
       <ul class="bullets">
-        <li>开展静态/时态知识图谱补全、多模态与时间感知实体对齐、复杂逻辑推理及问答系统研究，在 NLP/DM 国际顶会顶刊发表论文 20 余篇。</li>
+        <li>深入研究静态与时态知识图谱表示学习及推理，涵盖基于规则/时态信息的知识图谱补全、时间感知的跨图谱实体对齐、时态规则挖掘及复杂逻辑推理。</li>
+        <li>研究基于知识图谱与查询嵌入的时态/事件问答系统，以及多模态与噪声感知实体对齐算法，在公开基准上验证并在 NLP/DM 领域国际顶级会议及期刊发表学术论文 <b>20 余篇</b>。</li>
       </ul>
     </div>
 
@@ -554,7 +563,8 @@ def render_cv_zh(data: Dict[str, object]) -> str:
       </div>
       <div class="entry-role">科研助理</div>
       <ul class="bullets">
-        <li>参与国家自然科学基金重点项目（61590925），研发光纤振动信号探测与深度学习模式识别算法（单篇引用超 100，获发明专利 1 项），并参与中科院战略性先导科技专项声学传感网络多源定位研究。</li>
+        <li>参与国家自然科学基金重点项目（Nos. 61590925），研究光纤振动信号探测与模式识别算法（降噪、时频分析、小波变换及 CNN/RNN），发表多篇高引论文（单篇引用超 100），开发并通过产品级验证的分布式光纤振动监控软件，获发明专利 1 项。</li>
+        <li>参与中国科学院战略性先导科技专项，负责基于 TDOA 算法的声学传感网络多源定位方法研究。</li>
       </ul>
     </div>
   </section>
