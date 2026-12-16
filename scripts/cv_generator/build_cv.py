@@ -350,10 +350,10 @@ def render_cv_en(data: Dict[str, object]) -> str:
       </div>
       <div class="entry-role">Co-founder &amp; Chief Technology Officer (CTO)</div>
       <ul class="bullets">
-        <li><b>Core Product Architecture &amp; R&amp;D:</b> Lead end-to-end architecture and engineering of enterprise dynamic knowledge base products (<b>Living KB</b>), the <b>Agent2Agent Plus</b> multi-agent framework, and the knowledge-driven <b>SynData Platform</b> covering continual pretraining, SFT, and RL data pipelines for agentic applications.</li>
-        <li><b>Open-Source Leadership:</b> Spearheaded the design and release of <b>DataArc-SynData-Toolkit</b> (ACL'26 Demo Track, <b>{data['toolkit_stars']} GitHub stars</b>), a unified closed-loop framework for multi-path, multimodal, and multilingual synthetic data generation and automated quality evaluation.</li>
-        <li><b>Frontier Technical Strategy:</b> Direct the company's core research roadmap across agentic systems, knowledge-driven corpus synthesis, privacy-preserving encrypted synthetic data, and dynamic LLM evaluation (e.g., JudgeAgent, Select2Reason, Financial Wind Tunnel).</li>
-        <li><b>Industry Collaboration &amp; Global Expansion:</b> Lead technical partnerships with leading universities, research institutes, and enterprise customers across finance, high-end manufacturing, and global low-resource multilingual markets (e.g., Middle East &amp; Southeast Asia); successfully closed multiple rounds of institutional financing (Seed, Seed+, and Angel rounds).</li>
+        <li><b>Enterprise Knowledge Systems &amp; Ontology (Context Graph / LivingKB):</b> Architected <b>LivingKB</b>, an engineering productization of Context Graphs that unifies enterprise knowledge, business rules, entity states, and tool permissions into a queryable domain ontology—achieving <b>8-minute</b> enterprise KB construction (100x speedup) and <b>+15%</b> QA accuracy (delivered to TCL Honghu Lab and enterprise clients).</li>
+        <li><b>Synthetic Data Infrastructure (Synthetic Experience / DataArc-SDT):</b> Led R&amp;D of the full-chain data synthesis, filtering, and quality-control platform <b>DataArc-SDT</b> (open-sourced as <b>DataArc-SynData-Toolkit</b>, ACL'26 Demo Track, <b>{data['toolkit_stars']} GitHub stars</b>, Top-100 Product at 2026 Hong Kong Electronics Fair)—achieving <b>+25.4%</b> training performance over Stanford EntiGraph with <b>85.7%</b> lower generation cost and <b>7.4x</b> effective sample efficiency while keeping raw data strictly on-premise.</li>
+        <li><b>Agentic Systems, RL Environments &amp; Agent Evaluation (Arc-Gym):</b> Built <b>Arc-Gym</b>, a closed-loop RL training and agent evaluation platform integrating state simulation, rollout, and automated LLM-as-a-Judge verification. Lifted insurance decision benchmark accuracy from <b>0.307 to 0.708</b> (+40.1 pp, <b>21.6 ms</b> P50 latency) and achieved <b>14.5% WER</b> on low-resource multilingual speech AI (vs. 55.9% Google), deployed across enterprise partners in finance/insurance and Southeast Asia.</li>
+        <li><b>National Infrastructure, Standards &amp; IP:</b> Directed data &amp; post-training framework delivery for a national NDRC large-model program (sole selected startup; adapted <b>15 leading open-source models across 3+ domestic AI chips</b>); co-authored China's national standard draft <i>High-Quality Datasets — Technical Requirements for Data Synthesis</i> and group standard <i>T/AIIA 014—2025</i>; holds <b>3 granted invention patents</b>.</li>
       </ul>
     </div>
 
@@ -404,6 +404,7 @@ def render_cv_en(data: Dict[str, object]) -> str:
         <div class="pub-group-title">Honors &amp; Awards</div>
         <ul class="bullets">
           <li><b>Area Chair</b> for <b>ACL 2026</b> and <b>WWW 2027</b></li>
+          <li><b>HICOOL 2026 Global Entrepreneurship Competition</b> — Third Prize</li>
           <li>Selected for <b>Huawei "Genius Youth" Program</b></li>
           <li><b>Shenzhen "Pengcheng Peacock Plan"</b> Category B Distinguished Talent (2023–2026)</li>
           <li>Ranked <b>27th Worldwide</b>, AI 2000 / AMiner Most Influential Scholars in Knowledge Engineering (2020–2023)</li>
@@ -522,10 +523,10 @@ def render_cv_zh(data: Dict[str, object]) -> str:
       </div>
       <div class="entry-role">联合创始人 &amp; CTO</div>
       <ul class="bullets">
-        <li><b>核心产品架构与研发：</b>负责面向智能体应用的企业级动态知识库产品（<b>Living KB</b>）、<b>Agent2Agent Plus</b> 多智能体框架以及知识驱动合成数据平台（<b>SynData Platform</b>）的整体研发，覆盖大模型继续预训练、SFT 与强化学习（RL）全阶段数据生产与评测闭环。</li>
-        <li><b>开源生态建设：</b>主导开源多路径、多模态、多语种闭环合成数据平台 <b>DataArc-SynData-Toolkit</b>（ACL'26 Demo Track，GitHub 已获 <b>{data['toolkit_stars']} Stars</b>），将前沿合成数据算法转化为标准工业级工具链。</li>
-        <li><b>前沿技术领导：</b>领导公司在智能体系统、知识驱动语料合成、隐私保护加密合成数据以及大模型动态评测等核心方向的技术攻关与论文产出。</li>
-        <li><b>产学研合作与商业落地：</b>统筹公司与高校、研究院及海内外头部企业（金融、高端制造、中东及东南亚等小语种高 AI 需求市场）的技术合作与商业化落地；公司已连续完成种子轮、种子+轮及新一轮等多轮机构融资。</li>
+        <li><b>企业级知识系统与本体（Context Graph / LivingKB）：</b>主导语境图谱（Context Graph）工程化产品 <b>LivingKB</b> 研发，将复杂企业规则、业务状态、领域本体与工具权限统一表示为可查询业务情境，实现 <b>8 分钟完成企业知识库建库</b>（效率提升百倍）、知识问答准确率提升 <b>+15%</b>，已成功交付 TCL 鸿鹄实验室等行业客户。</li>
+        <li><b>合成数据技术底座（Synthetic Experience / DataArc-SDT）：</b>主导面向垂直 AI 持续学习的合成、筛选与质控全链路平台 <b>DataArc-SDT</b>（开源 <b>DataArc-SynData-Toolkit</b>，ACL'26 Demo Track，GitHub <b>{data['toolkit_stars']} Stars</b>，入选 2026 香港电子展百强产品），在原始数据不出客户环境前提下，训练效果较斯坦福 EntiGraph 提升 <b>+25.4%</b>、生成成本降低 <b>85.7%</b>、等效样本效率达 <b>7.4×</b>。</li>
+        <li><b>智能体系统、RL 环境与评估系统（Arc-Gym）：</b>主导构建集状态模拟、Rollout 与自动化 Judge 于一体的智能体训练与评估平台 <b>Arc-Gym</b>；在真实保险专业决策 Benchmark 上将准确率从 <b>0.307 提升至 0.708</b>（+40.1 pp，单次决策 P50 延迟 <b>21.6 ms</b>）；在小语种语音与本地化智能体场景词错误率低至 <b>14.5%</b>（优于 Google 55.9%），落地金融保险及东南亚多家行业龙头客户。</li>
+        <li><b>国家级工程、行业标准与知识产权：</b>承担<b>国家发改委大模型重大项目</b>数据与训推框架研发（唯一入选初创企业，完成 <b>15 个主流开源模型 × 3+ 种国产 AI 芯片</b>全链路适配）；参编首个合成数据国家标准计划《高质量数据集 数据合成技术要求》及团体标准 T/AIIA 014—2025；个人拥有 <b>3 项授权发明专利</b>。</li>
       </ul>
     </div>
 
@@ -576,6 +577,7 @@ def render_cv_zh(data: Dict[str, object]) -> str:
         <div class="pub-group-title">荣誉与奖项</div>
         <ul class="bullets">
           <li>入选国际顶会 <b>ACL 2026</b> 与 <b>WWW 2027 领域主席（Area Chair）</b></li>
+          <li><b>HICOOL 2026 全球创业大赛三等奖</b></li>
           <li>入选<b>华为「天才少年」计划</b></li>
           <li>深圳市「鹏城孔雀计划」<b>特聘岗位 B 档人才</b>（2023–2026）</li>
           <li><b>AMiner 全球 AI 学者榜单</b>知识工程领域全球第 27 名（2020–2023）</li>
