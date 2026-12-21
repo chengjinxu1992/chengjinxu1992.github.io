@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-19T01:01:29.915843+00:00",
+  "last_run_utc": "2026-12-21T08:31:11.169490+00:00",
   "processed_feishu_message_ids": [
     "eW9NaWVyMkcyK0RDVDhZcS8rL2FmMWtQZnFVPQ==",
     "dXFpN0FOckkwcGhOdGtxM2MzbmlHYStzQlJNPQ==",
@@ -53,7 +53,13 @@
     "WEZZMDYyZGtoZkdFSWJZQ3BxTXpLNDBMbmN3PQ==",
     "dG5wWkxmNy9zdnpKbjRPVzZ2QXZRbkFBZ2c4PQ==",
     "a0RRN2l0MmpYZlhjSjF6cUZBUmNnUnlic0NFPQ==",
-    "TWNsZ05yVGQzeVBMTVZqVUhmMllKYTUrd3JnPQ=="
+    "TWNsZ05yVGQzeVBMTVZqVUhmMllKYTUrd3JnPQ==",
+    "NFY2YjhzWFJVUy84OC9WZ2g2LzM5a2JWUXJ3PQ==",
+    "QjZwZWJQL2pySG5ocDdqZ2tFbFdwaXZHcTNrPQ==",
+    "TmFYNkE3cXV5SW1xU3Ywb3M4cWE4Zk5UVm4wPQ==",
+    "UnZ2NDU5R1VzWFpSeEtEdTE4YVVSK2hsaktzPQ==",
+    "aW9qQ25GVGpIYUhFUlcyKzZzUGp2SE9JeUdzPQ==",
+    "QmVURWpUVndSbHYwQzNBQ21kcUhpcy9Fa2VZPQ=="
   ],
   "seen_news_urls": [
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IRmxXcDB0bHJXOFNiVEMwbWt4bUJjVGl1MElwd3pCdjlHTFE2Q09odjdrbW1ocmJJbEZIVTlwd1Q0dlJHWEV6UnA2OXR1cXhCelE?oc=5",
@@ -71,7 +77,7 @@
   ],
   "last_scholar_stats": {
     "source": "google_scholar_direct",
-    "citations": 7700,
+    "citations": 7724,
     "h_index": 29,
     "i10_index": 48,
     "total_papers": 75
