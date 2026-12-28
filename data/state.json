@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-25T01:01:37.140507+00:00",
+  "last_run_utc": "2026-12-28T02:23:18.076242+00:00",
   "processed_feishu_message_ids": [
     "eW9NaWVyMkcyK0RDVDhZcS8rL2FmMWtQZnFVPQ==",
     "dXFpN0FOckkwcGhOdGtxM2MzbmlHYStzQlJNPQ==",
@@ -69,7 +69,10 @@
     "ZjdIcTRIWFZxcDhRWTNKVVdHMHdRTVU0OTVNPQ==",
     "VzFQWDdYQ0V1bjZOQTlPaW5ZSU5SZml6ck1vPQ==",
     "MWlueU1JZTBHbjRSTi91NmpjUlRyOEJtWHhBPQ==",
-    "VnBkNDltZURsZlVBM1loM0VIK3NMTDZUZ2NJPQ=="
+    "VnBkNDltZURsZlVBM1loM0VIK3NMTDZUZ2NJPQ==",
+    "NHdCVDQrZE51VUhQTlNXVnhKSHhqWDZKSXF3PQ==",
+    "VmhTb1dyVzJTR0VrMnF2dGxqMk5nTTBBU2p3PQ==",
+    "Z0xkajFlZm1kNXRCM2pDMmVWemp3NUNsaUEwPQ=="
   ],
   "seen_news_urls": [
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IRmxXcDB0bHJXOFNiVEMwbWt4bUJjVGl1MElwd3pCdjlHTFE2Q09odjdrbW1ocmJJbEZIVTlwd1Q0dlJHWEV6UnA2OXR1cXhCelE?oc=5",
@@ -87,7 +90,7 @@
   ],
   "last_scholar_stats": {
     "source": "google_scholar_direct",
-    "citations": 7786,
+    "citations": 7835,
     "h_index": 29,
     "i10_index": 48,
     "total_papers": 75
