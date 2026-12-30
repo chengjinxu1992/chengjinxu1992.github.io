@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-29T01:01:17.528930+00:00",
+  "last_run_utc": "2026-12-30T01:01:11.527189+00:00",
   "processed_feishu_message_ids": [
     "eW9NaWVyMkcyK0RDVDhZcS8rL2FmMWtQZnFVPQ==",
     "dXFpN0FOckkwcGhOdGtxM2MzbmlHYStzQlJNPQ==",
@@ -91,7 +91,7 @@
   ],
   "last_scholar_stats": {
     "source": "google_scholar_direct",
-    "citations": 7856,
+    "citations": 7861,
     "h_index": 29,
     "i10_index": 48,
     "total_papers": 75
