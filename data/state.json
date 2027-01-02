@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-30T01:01:11.527189+00:00",
+  "last_run_utc": "2027-01-02T01:01:45.133556+00:00",
   "processed_feishu_message_ids": [
     "eW9NaWVyMkcyK0RDVDhZcS8rL2FmMWtQZnFVPQ==",
     "dXFpN0FOckkwcGhOdGtxM2MzbmlHYStzQlJNPQ==",
@@ -73,7 +73,21 @@
     "NHdCVDQrZE51VUhQTlNXVnhKSHhqWDZKSXF3PQ==",
     "VmhTb1dyVzJTR0VrMnF2dGxqMk5nTTBBU2p3PQ==",
     "Z0xkajFlZm1kNXRCM2pDMmVWemp3NUNsaUEwPQ==",
-    "Qnc3U2txdExiNTBrOUVsQmtHTHdvTnQvRUxrPQ=="
+    "Qnc3U2txdExiNTBrOUVsQmtHTHdvTnQvRUxrPQ==",
+    "TVVhakl0enBFWDBlc2hwbEZ4SVNFTzlmNzl3PQ==",
+    "STRNOXJwbzY3aVdPWHdRbmNEaWdVcnlnSGdvPQ==",
+    "eHptd0svZDFnd085djlXUnlVKzNNVVFEdE5RPQ==",
+    "aEQrcDVoZEREZkc2T0lhS1ZxbUJrZmVVV2hFPQ==",
+    "ZzBiQmRnZ25ZcWN0MXdWTXFXWFhoNzBoM2lvPQ==",
+    "RFNIYXVscSs4UzlRa0FRcDRXTENjZDFJZlk4PQ==",
+    "M1JOc2hKdUZ4ZE1ZMUZyWGgyT2lrLzNONTQ4PQ==",
+    "bWNTNk95VTZxcE51ZlNnSHk4c0R3aVJSVmpVPQ==",
+    "ZlcyWndEU0hxYk9SaElHb2tJMUN5VUNXc3JJPQ==",
+    "bFZzQXBQL0R2OXRmU3BEc2V0UVlLWFQ5SUNVPQ==",
+    "S0lueGJYbHhVeDNFdUQ1dTZpcURKU0Q2eWpNPQ==",
+    "YkFQaWtjcndvbnRURkU2UlgzVU9LMkxzM04wPQ==",
+    "TndXc1RHUGRTTlNZd2RZM3p6NWcyZyt6T1JZPQ==",
+    "elY5aTBBWnE4NUlkd2ZoTUdNOEhGSm9DWWVnPQ=="
   ],
   "seen_news_urls": [
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IRmxXcDB0bHJXOFNiVEMwbWt4bUJjVGl1MElwd3pCdjlHTFE2Q09odjdrbW1ocmJJbEZIVTlwd1Q0dlJHWEV6UnA2OXR1cXhCelE?oc=5",
@@ -91,7 +105,7 @@
   ],
   "last_scholar_stats": {
     "source": "google_scholar_direct",
-    "citations": 7861,
+    "citations": 7894,
     "h_index": 29,
     "i10_index": 48,
     "total_papers": 75
